@@ -1,0 +1,1824 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Safe & Compliant Workplace Bundle | CPD Accredited Training</title>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800;900&family=Barlow:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root {
+  --orange: #e85d04;
+  --orange-light: #f48c06;
+  --orange-pale: #fff3e0;
+  --charcoal: #1a1a1a;
+  --charcoal-mid: #2c2c2c;
+  --charcoal-light: #3d3d3d;
+  --slate: #4a4a4a;
+  --smoke: #f5f5f0;
+  --white: #ffffff;
+  --text: #1a1a1a;
+  --text-light: #6b6b6b;
+  --border: #e0ddd8;
+  --green: #2d6a4f;
+  --green-light: #52b788;
+  --green-pale: #d8f3dc;
+  --yellow: #ffd60a;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  font-family: 'Barlow', sans-serif;
+  background: var(--smoke);
+  color: var(--text);
+  overflow-x: hidden;
+}
+
+/* ── NAV ── */
+nav {
+  position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+  background: var(--charcoal);
+  padding: 0 5%;
+  display: flex; align-items: center; justify-content: space-between;
+  height: 60px;
+  border-bottom: 3px solid var(--orange);
+}
+.nav-logo {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-weight: 900; font-size: 1.3rem;
+  color: var(--white); letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+.nav-logo span { color: var(--orange); }
+.nav-links { display: flex; gap: 2rem; list-style: none; }
+.nav-links a {
+  color: rgba(255,255,255,0.6); text-decoration: none;
+  font-size: 0.82rem; font-weight: 500;
+  letter-spacing: 0.06em; text-transform: uppercase;
+  transition: color 0.2s;
+}
+.nav-links a:hover { color: var(--orange); }
+.nav-cta {
+  background: var(--orange); color: var(--white);
+  padding: 0.5rem 1.3rem; font-size: 0.8rem; font-weight: 700;
+  letter-spacing: 0.08em; text-transform: uppercase;
+  text-decoration: none; transition: background 0.2s;
+  clip-path: polygon(8px 0%, 100% 0%, calc(100% - 8px) 100%, 0% 100%);
+}
+.nav-cta:hover { background: var(--orange-light); }
+
+/* ── HERO ── */
+.hero {
+  min-height: 100vh;
+  background: var(--charcoal);
+  display: grid; grid-template-columns: 1fr 1fr;
+  align-items: center;
+  padding: 80px 5% 60px;
+  position: relative; overflow: hidden;
+  gap: 4rem;
+}
+.hero-pattern {
+  position: absolute; inset: 0; opacity: 0.035;
+  background-image:
+    repeating-linear-gradient(45deg, #fff 0, #fff 1px, transparent 0, transparent 50%);
+  background-size: 20px 20px;
+}
+.hero-accent {
+  position: absolute; top: 0; right: 0;
+  width: 50%; height: 100%;
+  background: linear-gradient(135deg, transparent 40%, rgba(232,93,4,0.08) 100%);
+  pointer-events: none;
+}
+.hero-left { position: relative; z-index: 2; }
+.hero-eyebrow {
+  display: inline-flex; align-items: center; gap: 0.6rem;
+  font-size: 0.72rem; font-weight: 700;
+  letter-spacing: 0.15em; text-transform: uppercase;
+  color: var(--orange); margin-bottom: 1.5rem;
+}
+.hero-eyebrow::before {
+  content: ''; width: 30px; height: 2px; background: var(--orange);
+}
+.hero h1 {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: clamp(3rem, 6vw, 5.5rem);
+  font-weight: 900; color: var(--white);
+  line-height: 0.95; letter-spacing: -0.01em;
+  text-transform: uppercase; margin-bottom: 1.5rem;
+}
+.hero h1 .line-accent { color: var(--orange); display: block; }
+.hero h1 .line-thin {
+  font-weight: 300; letter-spacing: 0.1em;
+  font-size: 0.55em; color: rgba(255,255,255,0.5);
+  display: block; margin-bottom: 0.1em;
+}
+.hero-desc {
+  font-size: 1rem; color: rgba(255,255,255,0.55);
+  line-height: 1.7; max-width: 480px; margin-bottom: 2.5rem;
+  font-weight: 300;
+}
+.hero-ctas { display: flex; gap: 1rem; flex-wrap: wrap; }
+.btn-primary {
+  background: var(--orange); color: var(--white);
+  padding: 0.9rem 2rem; font-weight: 700; font-size: 0.85rem;
+  letter-spacing: 0.08em; text-transform: uppercase;
+  text-decoration: none; display: inline-flex; align-items: center; gap: 0.6rem;
+  clip-path: polygon(10px 0%, 100% 0%, calc(100% - 10px) 100%, 0% 100%);
+  transition: all 0.2s;
+}
+.btn-primary:hover { background: var(--orange-light); transform: translateY(-2px); }
+.btn-outline {
+  border: 1.5px solid rgba(255,255,255,0.2); color: rgba(255,255,255,0.7);
+  padding: 0.9rem 2rem; font-weight: 500; font-size: 0.85rem;
+  letter-spacing: 0.06em; text-transform: uppercase;
+  text-decoration: none; transition: all 0.2s;
+}
+.btn-outline:hover { border-color: var(--orange); color: var(--orange); }
+
+/* Hero right — big stat card */
+.hero-right {
+  position: relative; z-index: 2;
+  display: flex; flex-direction: column; gap: 1rem;
+}
+.hero-stat-card {
+  background: rgba(255,255,255,0.04);
+  border: 1px solid rgba(255,255,255,0.08);
+  border-left: 3px solid var(--orange);
+  padding: 20px 24px;
+  animation: slideIn 0.5s ease both;
+}
+.hero-stat-card:nth-child(2) { animation-delay: 0.1s; border-left-color: var(--green-light); }
+.hero-stat-card:nth-child(3) { animation-delay: 0.2s; border-left-color: var(--yellow); }
+@keyframes slideIn {
+  from { opacity:0; transform: translateX(30px); }
+  to { opacity:1; transform: translateX(0); }
+}
+.hsc-num {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 2.4rem; font-weight: 900; color: var(--white);
+  line-height: 1;
+}
+.hsc-num span { color: var(--orange); }
+.hsc-num.green span { color: var(--green-light); }
+.hsc-num.yellow span { color: var(--yellow); }
+.hsc-label { font-size: 0.82rem; color: rgba(255,255,255,0.4); margin-top: 0.2rem; }
+
+/* ── TRUST BAR ── */
+.trust-bar {
+  background: var(--charcoal-mid);
+  padding: 1rem 5%;
+  display: flex; align-items: center; justify-content: center;
+  gap: 3rem; flex-wrap: wrap;
+  border-top: 1px solid rgba(255,255,255,0.06);
+}
+.trust-item {
+  display: flex; align-items: center; gap: 0.5rem;
+  color: rgba(255,255,255,0.45); font-size: 0.78rem;
+  font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase;
+}
+.trust-dot {
+  width: 6px; height: 6px; border-radius: 50%;
+  background: var(--orange); flex-shrink: 0;
+}
+.trust-dot.g { background: var(--green-light); }
+.trust-dot.y { background: var(--yellow); }
+
+/* ── SECTION BASE ── */
+.section { padding: 90px 5%; }
+.section-tag {
+  font-size: 0.7rem; font-weight: 700;
+  letter-spacing: 0.15em; text-transform: uppercase;
+  color: var(--orange); margin-bottom: 0.7rem;
+  display: flex; align-items: center; gap: 0.5rem;
+}
+.section-tag::before { content:''; width:20px; height:2px; background:var(--orange); }
+.section-title {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: clamp(2rem, 4vw, 3.2rem);
+  font-weight: 900; color: var(--charcoal);
+  line-height: 1.05; text-transform: uppercase;
+  letter-spacing: -0.01em; margin-bottom: 0.8rem;
+}
+.section-sub {
+  font-size: 1rem; color: var(--text-light);
+  line-height: 1.7; max-width: 540px; font-weight: 300;
+}
+
+/* ── BUNDLE HERO ── */
+.bundle-section { background: var(--white); }
+.bundle-block {
+  display: grid; grid-template-columns: 1fr 400px;
+  gap: 4rem; align-items: start;
+}
+.bundle-categories { display: flex; flex-direction: column; gap: 1.5rem; margin-top: 2rem; }
+.cat-block {
+  border-left: 3px solid var(--border);
+  padding-left: 1.5rem; transition: border-color 0.2s;
+}
+.cat-block:hover { border-left-color: var(--orange); }
+.cat-block.green:hover { border-left-color: var(--green); }
+.cat-label {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 0.75rem; font-weight: 700;
+  letter-spacing: 0.15em; text-transform: uppercase;
+  margin-bottom: 0.3rem;
+}
+.cat-label.orange { color: var(--orange); }
+.cat-label.green { color: var(--green); }
+.cat-label.blue { color: #0077b6; }
+.cat-desc { font-size: 0.9rem; color: var(--text-light); line-height: 1.5; }
+
+/* Price card */
+.price-card {
+  background: var(--charcoal);
+  padding: 40px 32px; position: sticky; top: 80px;
+}
+.price-card-tag {
+  font-size: 0.68rem; font-weight: 700;
+  letter-spacing: 0.15em; text-transform: uppercase;
+  color: var(--orange); margin-bottom: 1rem;
+  display: flex; align-items: center; gap: 0.5rem;
+}
+.price-card-tag::before { content:''; width:16px; height:2px; background:var(--orange); }
+.pc-was { font-size: 0.82rem; color: rgba(255,255,255,0.3); text-decoration: line-through; }
+.pc-price {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 4rem; font-weight: 900; color: var(--white);
+  line-height: 1; margin: 0.2rem 0;
+}
+.pc-note { font-size: 0.75rem; color: rgba(255,255,255,0.3); margin-bottom: 1.2rem; }
+.pc-save {
+  display: inline-block; background: var(--orange);
+  color: var(--white); font-size: 0.72rem; font-weight: 700;
+  padding: 0.3rem 0.9rem; letter-spacing: 0.06em;
+  text-transform: uppercase; margin-bottom: 1.5rem;
+  clip-path: polygon(6px 0%, 100% 0%, calc(100% - 6px) 100%, 0% 100%);
+}
+.pc-features { list-style: none; margin-bottom: 1.8rem; }
+.pc-features li {
+  display: flex; align-items: center; gap: 0.7rem;
+  color: rgba(255,255,255,0.6); font-size: 0.85rem;
+  padding: 0.5rem 0; border-bottom: 1px solid rgba(255,255,255,0.05);
+}
+.pc-features li::before { content: '✓'; color: var(--orange); font-weight: 700; flex-shrink:0; }
+.btn-buy {
+  display: block; width: 100%; text-align: center;
+  background: var(--orange); color: var(--white);
+  padding: 1rem; font-weight: 700; font-size: 0.9rem;
+  letter-spacing: 0.08em; text-transform: uppercase;
+  text-decoration: none; transition: background 0.2s;
+  clip-path: polygon(10px 0%, 100% 0%, calc(100% - 10px) 100%, 0% 100%);
+}
+.btn-buy:hover { background: var(--orange-light); }
+
+/* ── COURSES ── */
+.courses-section { background: var(--smoke); }
+.courses-header {
+  display: flex; justify-content: space-between; align-items: flex-end;
+  margin-bottom: 3rem; flex-wrap: wrap; gap: 1rem;
+}
+.courses-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+  gap: 1.2rem;
+}
+.course-card {
+  background: var(--white);
+  border: 1px solid var(--border);
+  padding: 26px; position: relative;
+  transition: all 0.25s;
+  border-top: 3px solid transparent;
+}
+.course-card.hs { border-top-color: var(--orange); }
+.course-card.construction { border-top-color: #0077b6; }
+.course-card.env { border-top-color: var(--green); }
+.course-card:hover {
+  box-shadow: 0 8px 30px rgba(0,0,0,0.1);
+  transform: translateY(-3px);
+}
+.card-top {
+  display: flex; justify-content: space-between;
+  align-items: flex-start; margin-bottom: 1rem;
+}
+.card-icon {
+  width: 44px; height: 44px;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 1.3rem;
+  background: var(--smoke); flex-shrink: 0;
+}
+.card-icon.hs { background: var(--orange-pale); }
+.card-icon.construction { background: #e0f0ff; }
+.card-icon.env { background: var(--green-pale); }
+.card-price {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 1.4rem; font-weight: 900; color: var(--charcoal);
+}
+.card-num {
+  position: absolute; bottom: 20px; right: 22px;
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 3.5rem; font-weight: 900;
+  color: rgba(0,0,0,0.04); line-height: 1;
+  pointer-events: none;
+}
+.card-title {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 1.1rem; font-weight: 800;
+  color: var(--charcoal); margin-bottom: 0.6rem;
+  text-transform: uppercase; letter-spacing: 0.02em; line-height: 1.2;
+}
+.card-desc { font-size: 0.85rem; color: var(--text-light); line-height: 1.6; margin-bottom: 1.2rem; }
+.card-meta { display: flex; gap: 0.5rem; flex-wrap: wrap; }
+.tag {
+  font-size: 0.68rem; font-weight: 700;
+  padding: 0.2rem 0.6rem; letter-spacing: 0.05em; text-transform: uppercase;
+}
+.tag.hs { background: var(--orange-pale); color: #b74a00; }
+.tag.construction { background: #e0f0ff; color: #004e8a; }
+.tag.env { background: var(--green-pale); color: #1a4731; }
+.tag.gold { background: #fff8e1; color: #7a5200; }
+
+/* ── TABLE ── */
+.table-section { background: var(--white); }
+.price-table {
+  width: 100%; border-collapse: collapse;
+  border: 1px solid var(--border);
+}
+.price-table thead tr { background: var(--charcoal); }
+.price-table th {
+  padding: 1rem 1.2rem; text-align: left;
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 0.85rem; font-weight: 700;
+  color: rgba(255,255,255,0.6);
+  letter-spacing: 0.1em; text-transform: uppercase;
+}
+.price-table th:last-child { text-align: right; }
+.price-table tbody tr { border-bottom: 1px solid var(--border); transition: background 0.15s; }
+.price-table tbody tr:hover { background: var(--smoke); }
+.price-table td { padding: 0.9rem 1.2rem; font-size: 0.88rem; }
+.price-table td:last-child { text-align: right; }
+.td-cat {
+  width: 8px; padding: 0; border: none;
+}
+.td-cat.hs { background: var(--orange); }
+.td-cat.con { background: #0077b6; }
+.td-cat.env { background: var(--green); }
+.td-name { font-weight: 600; color: var(--charcoal); }
+.td-price {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-weight: 800; font-size: 1rem; color: var(--charcoal);
+}
+.price-table tfoot tr { background: var(--charcoal); }
+.price-table tfoot td {
+  padding: 1.1rem 1.2rem; font-weight: 700;
+  color: rgba(255,255,255,0.8);
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 1rem; letter-spacing: 0.03em; text-transform: uppercase;
+}
+.price-table tfoot td:last-child { text-align: right; }
+.save-chip {
+  display: inline-block; background: var(--orange);
+  color: var(--white); font-size: 0.72rem; font-weight: 700;
+  padding: 0.2rem 0.7rem; margin-left: 0.5rem;
+  clip-path: polygon(5px 0%, 100% 0%, calc(100% - 5px) 100%, 0% 100%);
+}
+
+/* ── WHO ── */
+.who-section { background: var(--smoke); }
+.who-grid {
+  display: grid; grid-template-columns: repeat(3,1fr);
+  gap: 1.2rem; margin-top: 3rem;
+}
+.who-card {
+  background: var(--white); border: 1px solid var(--border);
+  padding: 28px; transition: all 0.25s;
+  border-bottom: 3px solid transparent;
+}
+.who-card:hover { border-bottom-color: var(--orange); box-shadow: 0 4px 20px rgba(0,0,0,0.07); }
+.who-icon { font-size: 2rem; margin-bottom: 1rem; display: block; }
+.who-card h3 {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 1.05rem; font-weight: 800;
+  color: var(--charcoal); margin-bottom: 0.5rem;
+  text-transform: uppercase; letter-spacing: 0.03em;
+}
+.who-card p { font-size: 0.85rem; color: var(--text-light); line-height: 1.6; }
+
+/* ── JOB CORNER ── */
+.jobs-section { background: var(--white); }
+.jobs-stats {
+  display: grid; grid-template-columns: repeat(3,1fr);
+  gap: 1.2rem; margin: 2.5rem 0 3rem;
+}
+.jstat {
+  border: 1px solid var(--border); padding: 24px;
+  border-top: 3px solid var(--orange);
+}
+.jstat.green { border-top-color: var(--green); }
+.jstat.blue { border-top-color: #0077b6; }
+.jstat-num {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 2.2rem; font-weight: 900; color: var(--charcoal); line-height:1;
+}
+.jstat-num span { color: var(--orange); }
+.jstat.green .jstat-num span { color: var(--green); }
+.jstat.blue .jstat-num span { color: #0077b6; }
+.jstat-label { font-size: 0.78rem; color: var(--text-light); margin-top: 0.3rem; line-height:1.4; }
+.jobs-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(330px, 1fr));
+  gap: 1.2rem;
+}
+.job-card {
+  border: 1px solid var(--border); padding: 26px;
+  background: var(--smoke); transition: all 0.25s;
+  border-left: 3px solid transparent;
+}
+.job-card:hover {
+  background: var(--white); border-left-color: var(--orange);
+  box-shadow: 0 6px 24px rgba(0,0,0,0.08);
+}
+.job-card-top {
+  display: flex; justify-content: space-between;
+  align-items: flex-start; gap: 1rem; margin-bottom: 0.8rem;
+}
+.job-icon { font-size: 1.5rem; }
+.job-salary {
+  background: var(--charcoal); color: var(--white);
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 0.82rem; font-weight: 700;
+  padding: 0.3rem 0.8rem; letter-spacing: 0.04em;
+  white-space: nowrap;
+  clip-path: polygon(5px 0%, 100% 0%, calc(100% - 5px) 100%, 0% 100%);
+}
+.job-title {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 1rem; font-weight: 800;
+  color: var(--charcoal); margin-bottom: 0.5rem;
+  text-transform: uppercase; letter-spacing: 0.02em; line-height:1.2;
+}
+.job-desc { font-size: 0.82rem; color: var(--text-light); line-height: 1.6; margin-bottom: 1rem; }
+.job-tags { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-bottom: 0.9rem; }
+.job-tag {
+  background: var(--smoke); border: 1px solid var(--border);
+  color: var(--slate); font-size: 0.68rem; font-weight: 600;
+  padding: 0.2rem 0.5rem; letter-spacing: 0.04em; text-transform: uppercase;
+}
+.job-courses-label {
+  font-size: 0.68rem; font-weight: 700; color: var(--orange);
+  letter-spacing: 0.1em; text-transform: uppercase; margin-bottom: 0.3rem;
+}
+.job-courses-label.green { color: var(--green); }
+.job-courses-list { font-size: 0.78rem; color: var(--text-light); line-height: 1.5; }
+.salary-note {
+  margin-top: 2rem; padding: 16px 20px;
+  border: 1px solid var(--border); border-left: 3px solid var(--orange);
+  background: var(--smoke); font-size: 0.78rem;
+  color: var(--text-light); line-height: 1.6;
+}
+
+/* ── PRICING PLANS ── */
+.plans-section { background: var(--charcoal); padding: 90px 5%; }
+.plans-section .section-title { color: var(--white); }
+.plans-section .section-sub { color: rgba(255,255,255,0.4); }
+.plans-section .section-tag { color: var(--orange); }
+.plans-section .section-tag::before { background: var(--orange); }
+.plans-grid {
+  display: grid; grid-template-columns: repeat(3,1fr);
+  gap: 1.2rem; margin-top: 3rem;
+}
+.plan-card {
+  background: rgba(255,255,255,0.04);
+  border: 1px solid rgba(255,255,255,0.08);
+  padding: 36px; position: relative; transition: all 0.3s;
+}
+.plan-card:hover { border-color: var(--orange); background: rgba(232,93,4,0.07); }
+.plan-card.featured { border-color: var(--orange); background: rgba(232,93,4,0.08); }
+.plan-badge {
+  position: absolute; top: -12px; left: 50%; transform: translateX(-50%);
+  background: var(--orange); color: var(--white);
+  font-size: 0.65rem; font-weight: 700;
+  padding: 0.25rem 1rem; letter-spacing: 0.1em; text-transform: uppercase;
+  white-space: nowrap;
+  clip-path: polygon(5px 0%, 100% 0%, calc(100% - 5px) 100%, 0% 100%);
+}
+.plan-name {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 0.85rem; font-weight: 700;
+  color: rgba(255,255,255,0.4); margin-bottom: 0.4rem;
+  text-transform: uppercase; letter-spacing: 0.1em;
+}
+.plan-price {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 3.2rem; font-weight: 900; color: var(--white);
+  line-height: 1; margin-bottom: 0.3rem;
+}
+.plan-price sup { font-size: 1.3rem; vertical-align: super; }
+.plan-note {
+  font-size: 0.78rem; color: rgba(255,255,255,0.3);
+  margin-bottom: 1.5rem; padding-bottom: 1.5rem;
+  border-bottom: 1px solid rgba(255,255,255,0.07);
+}
+.plan-features { list-style: none; margin-bottom: 2rem; }
+.plan-features li {
+  display: flex; align-items: flex-start; gap: 0.6rem;
+  color: rgba(255,255,255,0.55); font-size: 0.85rem;
+  padding: 0.4rem 0;
+}
+.plan-features li::before { content:'✓'; color: var(--orange); font-weight:700; flex-shrink:0; }
+.btn-plan {
+  display: block; width: 100%; text-align: center;
+  padding: 0.85rem; font-weight: 700; font-size: 0.82rem;
+  letter-spacing: 0.08em; text-transform: uppercase;
+  text-decoration: none; transition: all 0.2s;
+  clip-path: polygon(8px 0%, 100% 0%, calc(100% - 8px) 100%, 0% 100%);
+}
+.btn-plan-primary { background: var(--orange); color: var(--white); }
+.btn-plan-primary:hover { background: var(--orange-light); }
+.btn-plan-outline { border: 1px solid rgba(255,255,255,0.2); color: rgba(255,255,255,0.6); }
+.btn-plan-outline:hover { border-color: var(--orange); color: var(--orange); }
+
+/* ── FAQ ── */
+.faq-section { background: var(--smoke); }
+.faq-grid {
+  display: grid; grid-template-columns: 1fr 1fr;
+  gap: 1rem; margin-top: 3rem;
+}
+.faq-item {
+  background: var(--white); border: 1px solid var(--border);
+  padding: 22px; border-left: 3px solid transparent;
+  transition: border-left-color 0.2s;
+}
+.faq-item:hover { border-left-color: var(--orange); }
+.faq-item h4 {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 1rem; font-weight: 800;
+  color: var(--charcoal); margin-bottom: 0.5rem;
+  text-transform: uppercase; letter-spacing: 0.02em;
+}
+.faq-item p { font-size: 0.85rem; color: var(--text-light); line-height: 1.6; }
+
+/* ── CTA ── */
+.cta-section {
+  background: var(--orange); padding: 80px 5%; text-align: center;
+  position: relative; overflow: hidden;
+}
+.cta-section::before {
+  content:'';
+  position: absolute; inset: 0; opacity: 0.08;
+  background-image: repeating-linear-gradient(45deg, #000 0, #000 1px, transparent 0, transparent 50%);
+  background-size: 16px 16px;
+}
+.cta-section h2 {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: clamp(2rem, 5vw, 4rem);
+  font-weight: 900; color: var(--white);
+  text-transform: uppercase; letter-spacing: -0.01em;
+  margin-bottom: 1rem; position: relative;
+}
+.cta-section p {
+  color: rgba(255,255,255,0.75); font-size: 1rem;
+  margin-bottom: 2.5rem; position: relative;
+  max-width: 480px; margin-left: auto; margin-right: auto;
+}
+.cta-btns { display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; position: relative; }
+.btn-cta-white {
+  background: var(--white); color: var(--orange);
+  padding: 0.9rem 2rem; font-weight: 700; font-size: 0.85rem;
+  letter-spacing: 0.08em; text-transform: uppercase;
+  text-decoration: none; transition: all 0.2s;
+  clip-path: polygon(10px 0%, 100% 0%, calc(100% - 10px) 100%, 0% 100%);
+}
+.btn-cta-white:hover { background: var(--charcoal); color: var(--white); }
+.btn-cta-outline {
+  border: 2px solid rgba(255,255,255,0.4); color: var(--white);
+  padding: 0.9rem 2rem; font-weight: 500; font-size: 0.85rem;
+  letter-spacing: 0.06em; text-transform: uppercase;
+  text-decoration: none; transition: all 0.2s;
+}
+.btn-cta-outline:hover { border-color: var(--white); }
+
+/* ── FOOTER ── */
+footer {
+  background: var(--charcoal); padding: 36px 5%;
+  text-align: center; border-top: 1px solid rgba(255,255,255,0.05);
+}
+footer p { font-size: 0.78rem; color: rgba(255,255,255,0.25); }
+footer a { color: var(--orange); text-decoration: none; }
+
+/* ── RESPONSIVE ── */
+@media (max-width: 1024px) {
+  .bundle-block { grid-template-columns: 1fr; }
+  .price-card { position: static; }
+}
+@media (max-width: 900px) {
+  .hero { grid-template-columns: 1fr; gap: 2rem; }
+  .hero-right { display: none; }
+  .who-grid { grid-template-columns: 1fr 1fr; }
+  .plans-grid { grid-template-columns: 1fr; }
+  .faq-grid { grid-template-columns: 1fr; }
+  .courses-grid { grid-template-columns: 1fr; }
+  .jobs-grid { grid-template-columns: 1fr; }
+  .jobs-stats { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 600px) {
+  .nav-links { display: none; }
+  .who-grid { grid-template-columns: 1fr; }
+  .jobs-stats { grid-template-columns: 1fr; }
+  .section { padding: 60px 4%; }
+  .hero { padding: 80px 4% 50px; }
+  .hero h1 { font-size: 2.8rem; }
+  .trust-bar { gap: 1.2rem; }
+  .section-title { font-size: 1.8rem; }
+}
+
+  /* ── CUSTOM BUNDLE ── */
+  .custom-section { background: var(--white); }
+  .custom-intro {
+    display: grid; grid-template-columns: 1fr 1fr;
+    gap: 4rem; align-items: start; margin-bottom: 2rem;
+  }
+  .custom-perks { display: flex; flex-direction: column; gap: 1rem; margin-top: 2rem; }
+  .custom-perk {
+    display: flex; align-items: flex-start; gap: 1rem;
+    background: var(--smoke); border: 1px solid var(--border);
+    border-left: 3px solid var(--orange); padding: 16px;
+  }
+  .perk-icon {
+    width: 40px; height: 40px; flex-shrink: 0;
+    background: var(--orange-pale); display: flex;
+    align-items: center; justify-content: center; font-size: 1.1rem;
+  }
+  .perk-text h4 {
+    font-family: "Barlow Condensed", sans-serif;
+    font-size: 0.95rem; font-weight: 800;
+    color: var(--charcoal); margin-bottom: 0.2rem;
+    text-transform: uppercase; letter-spacing: 0.02em;
+  }
+  .perk-text p { font-size: 0.82rem; color: var(--text-light); line-height: 1.5; }
+  .custom-builder {
+    background: var(--smoke); border: 1px solid var(--border);
+    border-top: 3px solid var(--orange); padding: 32px;
+  }
+  .builder-header {
+    display: flex; justify-content: space-between;
+    align-items: center; margin-bottom: 1.5rem; flex-wrap: wrap; gap: 0.8rem;
+  }
+  .builder-header h3 {
+    font-family: "Barlow Condensed", sans-serif;
+    font-size: 1.1rem; font-weight: 800;
+    color: var(--charcoal); text-transform: uppercase; letter-spacing: 0.03em;
+  }
+  .builder-counter {
+    background: var(--charcoal); color: var(--white);
+    font-family: "Barlow Condensed", sans-serif;
+    font-size: 0.82rem; font-weight: 700;
+    padding: 0.3rem 1rem; letter-spacing: 0.06em; text-transform: uppercase;
+    clip-path: polygon(6px 0%, 100% 0%, calc(100% - 6px) 100%, 0% 100%);
+    transition: background 0.3s;
+  }
+  .course-picker { display: flex; flex-direction: column; gap: 0.5rem; margin-bottom: 1rem; }
+  .picker-item {
+    display: flex; align-items: center; gap: 0.8rem;
+    background: var(--white); border: 1.5px solid var(--border);
+    padding: 11px 14px; cursor: pointer;
+    transition: all 0.2s; user-select: none;
+  }
+  .picker-item:hover { border-color: var(--orange); }
+  .picker-item.selected { border-color: var(--orange); background: var(--orange-pale); }
+  .picker-checkbox {
+    width: 18px; height: 18px; border: 2px solid var(--border);
+    flex-shrink: 0; display: flex; align-items: center;
+    justify-content: center; transition: all 0.2s; background: var(--white);
+    position: relative;
+  }
+  .picker-item.selected .picker-checkbox {
+    background: var(--orange); border-color: var(--orange);
+  }
+  .picker-item.selected .picker-checkbox::after {
+    content: "✓"; font-size: 0.7rem; font-weight: 700;
+    color: var(--white); position: absolute;
+  }
+  .picker-cat {
+    width: 8px; height: 8px; border-radius: 50%; flex-shrink: 0;
+  }
+  .picker-cat.hs { background: var(--orange); }
+  .picker-cat.con { background: #0077b6; }
+  .picker-cat.env { background: var(--green); }
+  .picker-name { font-size: 0.84rem; font-weight: 500; color: var(--text); flex: 1; line-height: 1.3; }
+  .picker-price {
+    font-family: "Barlow Condensed", sans-serif;
+    font-size: 0.95rem; font-weight: 800; color: var(--charcoal); flex-shrink: 0;
+  }
+  .cat-legend {
+    display: flex; gap: 1rem; margin-bottom: 1.2rem;
+    font-size: 0.72rem; color: var(--text-light);
+  }
+  .cat-legend span { display: flex; align-items: center; gap: 4px; }
+  .cat-dot { width: 8px; height: 8px; border-radius: 50%; display: inline-block; }
+  .builder-summary {
+    border-top: 1px solid var(--border); padding-top: 1.2rem; margin-bottom: 1.2rem;
+  }
+  .summary-row {
+    display: flex; justify-content: space-between;
+    align-items: center; margin-bottom: 0.4rem;
+    font-size: 0.85rem; color: var(--text-light);
+  }
+  .summary-row.total {
+    font-family: "Barlow Condensed", sans-serif;
+    font-size: 1.1rem; font-weight: 800; color: var(--charcoal);
+    margin-top: 0.5rem; padding-top: 0.5rem;
+    border-top: 1px solid var(--border);
+    text-transform: uppercase; letter-spacing: 0.02em;
+  }
+  .summary-saving { color: var(--orange); font-weight: 700; }
+  .builder-cta {
+    display: block; width: 100%; text-align: center;
+    background: var(--orange); color: var(--white);
+    padding: 0.95rem; font-family: "Barlow Condensed", sans-serif;
+    font-weight: 800; font-size: 1rem;
+    letter-spacing: 0.08em; text-transform: uppercase;
+    cursor: pointer; border: none; transition: all 0.2s;
+    clip-path: polygon(10px 0%, 100% 0%, calc(100% - 10px) 100%, 0% 100%);
+  }
+  .builder-cta:hover { background: var(--orange-light); transform: translateY(-2px); }
+  .builder-cta:disabled {
+    background: var(--border); color: var(--text-light);
+    cursor: not-allowed; transform: none; clip-path: none;
+  }
+  .builder-note {
+    font-size: 0.75rem; color: var(--text-light);
+    text-align: center; margin-top: 0.8rem; line-height: 1.5;
+  }
+
+  /* ── STUDENT ADVISOR ── */
+  .advisor-section {
+    background: var(--charcoal); padding: 90px 5%;
+    position: relative; overflow: hidden;
+  }
+  .advisor-section::before {
+    content: '';
+    position: absolute; inset: 0; opacity: 0.03;
+    background-image: repeating-linear-gradient(45deg, #fff 0, #fff 1px, transparent 0, transparent 50%);
+    background-size: 18px 18px;
+  }
+  .advisor-section::after {
+    content: '';
+    position: absolute; top: 0; right: 0;
+    width: 50%; height: 100%;
+    background: linear-gradient(135deg, transparent 40%, rgba(232,93,4,0.06) 100%);
+    pointer-events: none;
+  }
+  .advisor-grid {
+    display: grid; grid-template-columns: 1fr 1fr;
+    gap: 5rem; align-items: center; position: relative; z-index: 2;
+  }
+  .advisor-left .section-tag { color: var(--orange); }
+  .advisor-left .section-tag::before { background: var(--orange); }
+  .advisor-left .section-title { color: var(--white); }
+  .advisor-left .section-sub { color: rgba(255,255,255,0.5); margin-bottom: 2rem; }
+  .advisor-features { display: flex; flex-direction: column; gap: 0.7rem; margin-bottom: 2rem; }
+  .advisor-feature {
+    display: flex; align-items: center; gap: 0.8rem;
+    color: rgba(255,255,255,0.65); font-size: 0.88rem;
+  }
+  .advisor-feature::before {
+    content: "✓"; width: 22px; height: 22px; min-width: 22px;
+    background: rgba(232,93,4,0.15); border: 1px solid rgba(232,93,4,0.35);
+    display: flex; align-items: center; justify-content: center;
+    color: var(--orange); font-size: 0.7rem; font-weight: 700;
+  }
+  .advisor-avatars {
+    display: flex; align-items: center; gap: 0.8rem; margin-top: 1rem;
+  }
+  .avatar-stack { display: flex; }
+  .avatar {
+    width: 40px; height: 40px; border-radius: 50%;
+    background: var(--orange); border: 2px solid var(--charcoal);
+    display: flex; align-items: center; justify-content: center;
+    font-size: 1rem; margin-left: -10px;
+  }
+  .avatar:first-child { margin-left: 0; }
+  .avatar-text { font-size: 0.8rem; color: rgba(255,255,255,0.4); line-height: 1.5; }
+  .avatar-text strong { color: var(--white); display: block; }
+  .advisor-form {
+    background: var(--white); padding: 40px;
+  }
+  .form-title {
+    font-family: "Barlow Condensed", sans-serif;
+    font-size: 1.3rem; font-weight: 900;
+    color: var(--charcoal); text-transform: uppercase;
+    letter-spacing: 0.02em; margin-bottom: 0.3rem;
+  }
+  .form-subtitle {
+    font-size: 0.82rem; color: var(--text-light);
+    margin-bottom: 1.8rem; line-height: 1.5;
+  }
+  .form-group { display: flex; flex-direction: column; gap: 0.4rem; margin-bottom: 1rem; }
+  .form-group label {
+    font-size: 0.72rem; font-weight: 700;
+    color: var(--charcoal); letter-spacing: 0.08em; text-transform: uppercase;
+  }
+  .form-group input,
+  .form-group textarea {
+    padding: 0.75rem 1rem;
+    border: 1.5px solid var(--border);
+    font-family: "Barlow", sans-serif;
+    font-size: 0.9rem; color: var(--text);
+    background: var(--smoke); transition: border-color 0.2s;
+    outline: none; width: 100%;
+  }
+  .form-group input:focus,
+  .form-group textarea:focus { border-color: var(--orange); background: var(--white); }
+  .form-group textarea { resize: vertical; min-height: 90px; }
+  .form-submit {
+    display: block; width: 100%;
+    background: var(--orange); color: var(--white);
+    padding: 1rem; border: none;
+    font-family: "Barlow Condensed", sans-serif;
+    font-weight: 800; font-size: 1rem;
+    letter-spacing: 0.08em; text-transform: uppercase;
+    cursor: pointer; transition: all 0.2s;
+    clip-path: polygon(10px 0%, 100% 0%, calc(100% - 10px) 100%, 0% 100%);
+  }
+  .form-submit:hover { background: var(--orange-light); transform: translateY(-2px); }
+  .form-privacy {
+    font-size: 0.72rem; color: var(--text-light);
+    text-align: center; margin-top: 0.8rem; line-height: 1.5;
+  }
+  .form-success { display: none; text-align: center; padding: 2rem 1rem; }
+  .form-success .success-icon { font-size: 3rem; margin-bottom: 1rem; display: block; }
+  .form-success h4 {
+    font-family: "Barlow Condensed", sans-serif;
+    font-size: 1.3rem; font-weight: 900;
+    color: var(--charcoal); text-transform: uppercase; margin-bottom: 0.5rem;
+  }
+  .form-success p { font-size: 0.88rem; color: var(--text-light); line-height: 1.6; }
+
+  @media (max-width: 900px) {
+    .custom-intro { grid-template-columns: 1fr; gap: 2rem; }
+    .advisor-grid { grid-template-columns: 1fr; gap: 2.5rem; }
+  }
+  @media (max-width: 600px) {
+    .advisor-form { padding: 24px; }
+    .custom-builder { padding: 20px; }
+  }
+
+
+/* Mobile navigation */
+.menu-toggle { display:none; }
+@media (max-width: 600px) {
+  nav { position: relative; height: auto; min-height: 60px; flex-wrap: wrap; padding: 12px 5%; }
+  .nav-logo { max-width: calc(100% - 52px); }
+  .menu-toggle { display:flex; align-items:center; justify-content:center; margin-left:auto; width:40px; height:40px; border:1px solid rgba(255,255,255,0.25); background:transparent; color:var(--white); font-size:1.1rem; }
+  .nav-cta { display:none; }
+  .nav-links { order:3; width:100%; display:none; flex-direction:column; gap:0; padding:10px 0 0; margin-top:10px; border-top:1px solid rgba(255,255,255,0.12); }
+  .nav-links.open { display:flex; }
+  .nav-links a { display:block; padding:10px 0; }
+}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-logo">Safe<span>&</span>Compliant<span>Pro</span></div>
+  <ul class="nav-links">
+    <li><a href="#courses">Courses</a></li>
+    <li><a href="#jobs">Job Corner</a></li>
+    <li><a href="#pricing">Pricing</a></li>
+    <li><a href="#faq">FAQ</a></li>
+  </ul>
+  <a href="#pricing" class="nav-cta">Get Bundle →</a>
+  <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" onclick="scToggleMenu(this)">☰</button>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-pattern"></div>
+  <div class="hero-accent"></div>
+
+  <div class="hero-left">
+    <div class="hero-eyebrow">CPD Accredited · UK Workplace Compliance</div>
+    <h1>
+      <span class="line-thin">The Complete</span>
+      <span class="line-accent">Safe &</span>
+      Compliant
+      <span style="color:rgba(255,255,255,0.9)">Workplace</span>
+      <span class="line-accent">Bundle</span>
+    </h1>
+    <p class="hero-desc">12 CPD-accredited courses covering Health & Safety, Construction Compliance, Environmental Sustainability, first aid awareness, and noise/vibration risks — practical training to help UK workers, contractors, and employers stay safer and audit-ready.</p>
+    <div class="hero-ctas">
+      <a href="#pricing" class="btn-primary">Get Full Bundle — £79 ↓</a>
+      <a href="#courses" class="btn-outline">Browse All 12 Courses</a>
+    </div>
+  </div>
+
+  <div class="hero-right">
+    <div class="hero-stat-card">
+      <div class="hsc-num"><span>140,000</span></div>
+      <div class="hsc-label">Unfilled UK construction vacancies right now — all need compliance training</div>
+    </div>
+    <div class="hero-stat-card">
+      <div class="hsc-num green"><span>76%</span></div>
+      <div class="hsc-label">Of UK employers in public services & care cannot find skilled, trained staff (ManpowerGroup 2026)</div>
+    </div>
+    <div class="hero-stat-card">
+      <div class="hsc-num yellow"><span>£1M+</span></div>
+      <div class="hsc-label">Average HSE fine for workplace safety breaches — training is not optional</div>
+    </div>
+  </div>
+</section>
+
+<!-- TRUST BAR -->
+<div class="trust-bar">
+  <div class="trust-item"><div class="trust-dot"></div> CPD Accredited</div>
+  <div class="trust-item"><div class="trust-dot"></div> HSE Aligned</div>
+  <div class="trust-item"><div class="trust-dot g"></div> HSE Aligned</div>
+  <div class="trust-item"><div class="trust-dot g"></div> CITB Recognised</div>
+  <div class="trust-item"><div class="trust-dot y"></div> Self-Paced</div>
+  <div class="trust-item"><div class="trust-dot y"></div> Instant Certificate</div>
+</div>
+
+<!-- BUNDLE OVERVIEW -->
+<section class="section bundle-section" id="bundle">
+  <div class="bundle-block">
+    <div>
+      <div class="section-tag">What's Inside</div>
+      <h2 class="section-title">One Bundle.<br>Three Pillars of<br>UK Compliance.</h2>
+      <p class="section-sub">The Safe & Compliant Workplace Bundle is built around practical risk areas UK employers are expected to manage: workplace safety, construction hazards, environmental duties, first aid awareness, and exposure risks such as noise and vibration.</p>
+      <div class="bundle-categories">
+        <div class="cat-block">
+          <div class="cat-label orange">🦺 Pillar 1 — Health & Safety Core (5 Courses)</div>
+          <div class="cat-desc">The practical safety foundation every UK employee needs. Risk assessment, fire safety, manual handling, RAMS, and first aid awareness for workplaces from offices to construction sites.</div>
+        </div>
+        <div class="cat-block green">
+          <div class="cat-label green">🏗️ Pillar 2 — Construction Compliance (5 Courses)</div>
+          <div class="cat-desc">Targeted at the 140,000+ vacancies in UK construction. CDM Regulations, working at height, COSHH, asbestos awareness, and noise/vibration controls — key risk areas for UK construction and industrial workplaces.</div>
+        </div>
+        <div class="cat-block">
+          <div class="cat-label blue">🌱 Pillar 3 — Environmental & Sustainability (2 Courses)</div>
+          <div class="cat-desc">A fast-growing compliance niche for UK workplaces. Net zero awareness and environmental compliance help teams reduce waste, pollution, and sustainability risks.</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="price-card">
+      <div class="price-card-tag">Full Bundle Price</div>
+      <div class="pc-was">Individual total: £132</div>
+      <div class="pc-price">£79</div>
+      <div class="pc-note">per learner · VAT may apply</div>
+      <div class="pc-save">🎉 Save £53 — 40% OFF</div>
+      <ul class="pc-features">
+        <li>All 12 CPD accredited courses</li>
+        <li>Instant access on any device</li>
+        <li>CPD certificate on completion</li>
+        <li>365-day access</li>
+        <li>Self-paced — no time pressure</li>
+        <li>HSE-aligned workplace content</li>
+      </ul>
+      <a href="#advisor" class="btn-buy">Enrol Now — £79</a>
+    </div>
+  </div>
+</section>
+
+<!-- COURSES -->
+<section class="section courses-section" id="courses">
+  <div class="courses-header">
+    <div>
+      <div class="section-tag">Course Breakdown</div>
+      <h2 class="section-title">All 12 Courses<br>in the Bundle</h2>
+    </div>
+    <div style="display:flex;gap:1rem;flex-wrap:wrap;align-items:center;">
+      <span class="tag hs">🦺 Health & Safety</span>
+      <span class="tag construction">🏗️ Construction</span>
+      <span class="tag env">🌱 Environmental</span>
+    </div>
+  </div>
+
+  <div class="courses-grid">
+
+    <div class="course-card hs">
+      <div class="card-num">01</div>
+      <div class="card-top">
+        <div class="card-icon hs">🦺</div>
+        <div class="card-price">£12</div>
+      </div>
+      <div class="card-title">Health & Safety in the Workplace (Level 2)</div>
+      <div class="card-desc">The essential foundation course for every UK worker. Covers employer and employee duties under the Health & Safety at Work Act 1974, hazard identification, safe working practices, PPE, and accident reporting. Core awareness for workers across many UK roles.</div>
+      <div class="card-meta">
+        <span class="tag hs">1.5 hrs</span>
+        <span class="tag hs">All Staff</span>
+        <span class="tag gold">⭐ Bestseller</span>
+      </div>
+    </div>
+
+    <div class="course-card hs">
+      <div class="card-num">02</div>
+      <div class="card-top">
+        <div class="card-icon hs">🔃</div>
+        <div class="card-price">£10</div>
+      </div>
+      <div class="card-title">Manual Handling & Ergonomics for Workers</div>
+      <div class="card-desc">Manual handling injuries account for over a third of UK workplace injuries. This course covers the Manual Handling Operations Regulations 1992, safe lifting techniques, ergonomic risk assessment, and how to reduce musculoskeletal disorders in any workplace setting.</div>
+      <div class="card-meta">
+        <span class="tag hs">1 hr</span>
+        <span class="tag hs">All Sectors</span>
+        <span class="tag gold">⭐ High Demand</span>
+      </div>
+    </div>
+
+    <div class="course-card hs">
+      <div class="card-num">03</div>
+      <div class="card-top">
+        <div class="card-icon hs">🔥</div>
+        <div class="card-price">£10</div>
+      </div>
+      <div class="card-title">Fire Safety Awareness & Evacuation Procedures</div>
+      <div class="card-desc">Covers the Regulatory Reform (Fire Safety) Order 2005, fire triangle and classes of fire, fire risk assessment basics, alarm and evacuation procedures, fire extinguisher types, and the role of fire marshals. Essential awareness for workplace fire safety arrangements.</div>
+      <div class="card-meta">
+        <span class="tag hs">1 hr</span>
+        <span class="tag hs">All Staff</span>
+        <span class="tag hs">Legal Requirement</span>
+      </div>
+    </div>
+
+    <div class="course-card hs">
+      <div class="card-num">04</div>
+      <div class="card-top">
+        <div class="card-icon hs">📋</div>
+        <div class="card-price">£12</div>
+      </div>
+      <div class="card-title">Risk Assessment & Method Statements (RAMS)</div>
+      <div class="card-desc">Teaches workers and supervisors how to write and interpret RAMS documents — aligned with the Management of Health & Safety at Work Regulations 1999. Covers five-step risk assessment, hierarchy of controls, and dynamic risk assessment in live environments.</div>
+      <div class="card-meta">
+        <span class="tag hs">1.5 hrs</span>
+        <span class="tag hs">Supervisors</span>
+        <span class="tag hs">Managers</span>
+      </div>
+    </div>
+
+    <div class="course-card construction">
+      <div class="card-num">05</div>
+      <div class="card-top">
+        <div class="card-icon construction">🏗️</div>
+        <div class="card-price">£14</div>
+      </div>
+      <div class="card-title">Construction Design & Management (CDM) Regulations</div>
+      <div class="card-desc">CDM 2015 is the primary UK regulation governing health, safety, and welfare in construction projects. This course covers duty holder roles (client, principal designer, principal contractor), notification requirements, construction phase plans, and health & safety files.</div>
+      <div class="card-meta">
+        <span class="tag construction">2 hrs</span>
+        <span class="tag construction">Construction</span>
+        <span class="tag gold">⭐ Bestseller</span>
+      </div>
+    </div>
+
+    <div class="course-card construction">
+      <div class="card-num">06</div>
+      <div class="card-top">
+        <div class="card-icon construction">📐</div>
+        <div class="card-price">£12</div>
+      </div>
+      <div class="card-title">Working at Height Safety</div>
+      <div class="card-desc">Falls from height remain the single biggest cause of workplace fatalities in the UK. This course covers the Work at Height Regulations 2005, hierarchy of controls for working at height, scaffold, ladder, and MEWP safety, and rescue planning. HSE-aligned content throughout.</div>
+      <div class="card-meta">
+        <span class="tag construction">1.5 hrs</span>
+        <span class="tag construction">Construction</span>
+        <span class="tag construction">Facilities</span>
+      </div>
+    </div>
+
+    <div class="course-card construction">
+      <div class="card-num">07</div>
+      <div class="card-top">
+        <div class="card-icon construction">⚗️</div>
+        <div class="card-price">£10</div>
+      </div>
+      <div class="card-title">COSHH — Control of Substances Hazardous to Health</div>
+      <div class="card-desc">The COSHH Regulations 2002 require employers to assess and control exposure to hazardous substances. This course covers COSHH assessment, substance classifications, safe storage and handling, personal protective equipment, health surveillance, and emergency procedures.</div>
+      <div class="card-meta">
+        <span class="tag construction">1 hr</span>
+        <span class="tag construction">Construction</span>
+        <span class="tag hs">Manufacturing</span>
+      </div>
+    </div>
+
+    <div class="course-card construction">
+      <div class="card-num">08</div>
+      <div class="card-top">
+        <div class="card-icon construction">⚠️</div>
+        <div class="card-price">£10</div>
+      </div>
+      <div class="card-title">Asbestos Awareness for Construction Workers</div>
+      <div class="card-desc">Asbestos causes around 5,000 deaths per year in the UK — more than any other single work-related cause. This course covers the Control of Asbestos Regulations 2012, types of asbestos-containing materials (ACMs), how to identify risk, what to do if asbestos is disturbed, and legal duties.</div>
+      <div class="card-meta">
+        <span class="tag construction">1 hr</span>
+        <span class="tag construction">Legal Requirement</span>
+        <span class="tag gold">⭐ High Demand</span>
+      </div>
+    </div>
+
+    <div class="course-card env">
+      <div class="card-num">09</div>
+      <div class="card-top">
+        <div class="card-icon env">🌱</div>
+        <div class="card-price">£9</div>
+      </div>
+      <div class="card-title">Net Zero & Sustainability Awareness for Construction</div>
+      <div class="card-desc">The UK's legally binding net zero target by 2050 is already reshaping construction procurement and tendering. This course covers the UK net zero strategy, embodied carbon, sustainable materials, green building standards, and what sustainability means for construction workers on site today.</div>
+      <div class="card-meta">
+        <span class="tag env">1.5 hrs</span>
+        <span class="tag env">All Construction</span>
+        <span class="tag gold">🆕 Fast Growing</span>
+      </div>
+    </div>
+
+    <div class="course-card env">
+      <div class="card-num">10</div>
+      <div class="card-top">
+        <div class="card-icon env">♻️</div>
+        <div class="card-price">£9</div>
+      </div>
+      <div class="card-title">Environmental Compliance in the Workplace</div>
+      <div class="card-desc">Covers UK environmental legislation including the Environment Act 2021, waste management duties, pollution prevention, noise and dust control, and environmental incident reporting. Relevant for any UK workplace — from construction sites to offices and care settings.</div>
+      <div class="card-meta">
+        <span class="tag env">1 hr</span>
+        <span class="tag env">All Sectors</span>
+        <span class="tag env">Legal Requirement</span>
+      </div>
+    </div>
+
+    <div class="course-card hs">
+      <div class="card-num">11</div>
+      <div class="card-top">
+        <div class="card-icon hs">🩹</div>
+        <div class="card-price">£12</div>
+      </div>
+      <div class="card-title">First Aid at Work Awareness</div>
+      <div class="card-desc">Introduces workplace first aid responsibilities, first aid arrangements, common incidents, casualty awareness, escalation to emergency services, and the role of first aid equipment. Awareness-level training for employees and supervisors, not a practical first-aider qualification.</div>
+      <div class="card-meta">
+        <span class="tag hs">2.5 hrs</span>
+        <span class="tag hs">All Staff</span>
+        <span class="tag gold">🆕 New</span>
+      </div>
+    </div>
+
+    <div class="course-card construction">
+      <div class="card-num">12</div>
+      <div class="card-top">
+        <div class="card-icon construction">🔊</div>
+        <div class="card-price">£12</div>
+      </div>
+      <div class="card-title">Noise & Vibration at Work</div>
+      <div class="card-desc">Covers how workplace noise and vibration are generated, how exposure can affect workers and equipment, basic measurement concepts, control methods, hearing protection, vibration isolation, damping, and practical steps for reducing risk in industrial and construction environments.</div>
+      <div class="card-meta">
+        <span class="tag construction">1.5 hrs</span>
+        <span class="tag construction">Construction</span>
+        <span class="tag hs">Industrial</span>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- PRICING TABLE -->
+<section class="section table-section" id="compare">
+  <div class="section-tag">Transparent Pricing</div>
+  <h2 class="section-title">Individual vs Bundle</h2>
+  <p class="section-sub">Buy any course on its own or save 40% with the full bundle — the smarter choice for teams and employers.</p>
+  <div style="margin-top:2.5rem; overflow-x:auto;">
+    <table class="price-table">
+      <thead>
+        <tr>
+          <th style="width:8px;"></th>
+          <th>#</th>
+          <th>Course</th>
+          <th>Category</th>
+          <th>Duration</th>
+          <th>Price</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td class="td-cat hs"></td><td>01</td><td class="td-name">Health & Safety in the Workplace (Level 2)</td><td><span class="tag hs">H&S</span></td><td>1.5 hrs</td><td class="td-price">£12</td></tr>
+        <tr><td class="td-cat hs"></td><td>02</td><td class="td-name">Manual Handling & Ergonomics</td><td><span class="tag hs">H&S</span></td><td>1 hr</td><td class="td-price">£10</td></tr>
+        <tr><td class="td-cat hs"></td><td>03</td><td class="td-name">Fire Safety Awareness & Evacuation</td><td><span class="tag hs">H&S</span></td><td>1 hr</td><td class="td-price">£10</td></tr>
+        <tr><td class="td-cat hs"></td><td>04</td><td class="td-name">Risk Assessment & Method Statements (RAMS)</td><td><span class="tag hs">H&S</span></td><td>1.5 hrs</td><td class="td-price">£12</td></tr>
+        <tr><td class="td-cat con"></td><td>05</td><td class="td-name">CDM Regulations</td><td><span class="tag construction">Construction</span></td><td>2 hrs</td><td class="td-price">£14</td></tr>
+        <tr><td class="td-cat con"></td><td>06</td><td class="td-name">Working at Height Safety</td><td><span class="tag construction">Construction</span></td><td>1.5 hrs</td><td class="td-price">£12</td></tr>
+        <tr><td class="td-cat con"></td><td>07</td><td class="td-name">COSHH</td><td><span class="tag construction">Construction</span></td><td>1 hr</td><td class="td-price">£10</td></tr>
+        <tr><td class="td-cat con"></td><td>08</td><td class="td-name">Asbestos Awareness</td><td><span class="tag construction">Construction</span></td><td>1 hr</td><td class="td-price">£10</td></tr>
+        <tr><td class="td-cat env"></td><td>09</td><td class="td-name">Net Zero & Sustainability Awareness</td><td><span class="tag env">Environmental</span></td><td>1.5 hrs</td><td class="td-price">£9</td></tr>
+        <tr><td class="td-cat env"></td><td>10</td><td class="td-name">Environmental Compliance in the Workplace</td><td><span class="tag env">Environmental</span></td><td>1 hr</td><td class="td-price">£9</td></tr>
+        <tr><td class="td-cat hs"></td><td>11</td><td class="td-name">First Aid at Work Awareness</td><td><span class="tag hs">H&S</span></td><td>2.5 hrs</td><td class="td-price">£12</td></tr>
+        <tr><td class="td-cat con"></td><td>12</td><td class="td-name">Noise & Vibration at Work</td><td><span class="tag construction">Construction</span></td><td>1.5 hrs</td><td class="td-price">£12</td></tr>
+      </tbody>
+      <tfoot>
+        <tr>
+          <td colspan="4">Safe & Compliant Workplace Bundle — All 12 Courses</td>
+          <td>18+ hrs</td>
+          <td><span style="text-decoration:line-through;opacity:0.4;margin-right:0.4rem">£132</span> £79 <span class="save-chip">Save £53</span></td>
+        </tr>
+      </tfoot>
+    </table>
+  </div>
+</section>
+
+<!-- WHO IS IT FOR -->
+<section class="section who-section" id="who">
+  <div class="section-tag">Who It's For</div>
+  <h2 class="section-title">Built for Every Worker<br>in UK Industry</h2>
+  <p class="section-sub">Whether you're on a building site, in a care home, or managing a small business — this bundle has a course built for your role.</p>
+  <div class="who-grid">
+    <div class="who-card">
+      <span class="who-icon">🏗️</span>
+      <h3>Construction Workers & Trades</h3>
+      <p>Courses 5–8 are high-priority knowledge for UK site workers — CDM, working at height, COSHH, and asbestos awareness are the four most inspected areas by the HSE.</p>
+    </div>
+    <div class="who-card">
+      <span class="who-icon">🏢</span>
+      <h3>UK Businesses & Employers</h3>
+      <p>Courses 1–4 give your workforce a practical health and safety foundation. Buy team licences to train everyone at once and stay employer-compliant.</p>
+    </div>
+    <div class="who-card">
+      <span class="who-icon">🏥</span>
+      <h3>Health & Social Care Settings</h3>
+      <p>Fire safety, manual handling, risk assessment, and environmental compliance are common audit and inspection topics. This bundle covers them all in one purchase.</p>
+    </div>
+    <div class="who-card">
+      <span class="who-icon">🌱</span>
+      <h3>Sustainability Champions</h3>
+      <p>Courses 9–10 are perfect for anyone leading or contributing to their organisation's net zero journey — from sustainability officers to site managers and project leads.</p>
+    </div>
+    <div class="who-card">
+      <span class="who-icon">📐</span>
+      <h3>Supervisors & Safety Coordinators</h3>
+      <p>CDM regulations, RAMS, first aid awareness, and noise/vibration controls help supervisors spot risk earlier and support safer project delivery.</p>
+    </div>
+    <div class="who-card">
+      <span class="who-icon">👷</span>
+      <h3>Career Changers into Construction</h3>
+      <p>This bundle gives career changers the compliance knowledge base needed to get onto UK construction sites and register for a CSCS card alongside their practical training.</p>
+    </div>
+  </div>
+</section>
+
+<!-- JOB CORNER -->
+<section class="section jobs-section" id="jobs">
+  <div class="section-tag">Career Outcomes</div>
+  <h2 class="section-title">Job Corner — Where This<br>Bundle Takes You</h2>
+  <p class="section-sub">These are the real UK roles hiring right now — all of which list the compliance knowledge covered in this bundle as essential or desirable. Salary data sourced from Indeed, Glassdoor, and NHS Jobs 2026.</p>
+
+  <div class="jobs-stats">
+    <div class="jstat">
+      <div class="jstat-num"><span>140,000</span>+</div>
+      <div class="jstat-label">Unfilled UK construction vacancies — all need H&S compliance training</div>
+    </div>
+    <div class="jstat green">
+      <div class="jstat-num"><span>1M</span>+</div>
+      <div class="jstat-label">Additional construction workers needed by 2032 (CITB)</div>
+    </div>
+    <div class="jstat blue">
+      <div class="jstat-num"><span>£30k</span>–<span>£50k</span></div>
+      <div class="jstat-label">Earning range for qualified UK tradespeople with compliance certificates</div>
+    </div>
+  </div>
+
+  <div class="jobs-grid">
+    <div class="job-card">
+      <div class="job-card-top">
+        <div class="job-icon">🦺</div>
+        <div class="job-salary">£28,000 – £45,000</div>
+      </div>
+      <div class="job-title">Health & Safety Officer</div>
+      <div class="job-desc">Manages workplace safety compliance across construction sites, care homes, or commercial buildings. Conducts risk assessments, delivers toolbox talks, investigates incidents, and liaises with HSE inspectors.</div>
+      <div class="job-tags">
+        <span class="job-tag">Construction</span>
+        <span class="job-tag">Manufacturing</span>
+        <span class="job-tag">Care Sector</span>
+      </div>
+      <div class="job-courses-label">Relevant Bundle Courses</div>
+      <div class="job-courses-list">H&S Level 2 · RAMS · Manual Handling · Fire Safety</div>
+    </div>
+
+    <div class="job-card">
+      <div class="job-card-top">
+        <div class="job-icon">🏗️</div>
+        <div class="job-salary">£35,000 – £55,000</div>
+      </div>
+      <div class="job-title">CDM Coordinator / Principal Designer</div>
+      <div class="job-desc">Manages CDM 2015 compliance on UK construction projects — one of the most in-demand specialist roles in 2026. Responsible for pre-construction health & safety information, design risk management, and contractor coordination.</div>
+      <div class="job-tags">
+        <span class="job-tag">Construction</span>
+        <span class="job-tag">High Demand</span>
+        <span class="job-tag">Senior Role</span>
+      </div>
+      <div class="job-courses-label">Relevant Bundle Courses</div>
+      <div class="job-courses-list">CDM Regulations · RAMS · Working at Height · H&S Level 2</div>
+    </div>
+
+    <div class="job-card">
+      <div class="job-card-top">
+        <div class="job-icon">🖥️</div>
+        <div class="job-salary">£30,000 – £50,000</div>
+      </div>
+      <div class="job-title">Noise & Vibration Safety Coordinator</div>
+      <div class="job-desc">Supports employers with noise and vibration risk awareness, control measures, hearing protection arrangements, and safer use of vibrating tools and machinery in construction or industrial settings.</div>
+      <div class="job-tags">
+        <span class="job-tag">Construction</span>
+        <span class="job-tag">Fast Growing</span>
+        <span class="job-tag">Digital Role</span>
+      </div>
+      <div class="job-courses-label green">Relevant Bundle Courses</div>
+      <div class="job-courses-list">Noise & Vibration at Work · CDM Regulations · Health & Safety</div>
+    </div>
+
+    <div class="job-card">
+      <div class="job-card-top">
+        <div class="job-icon">🌱</div>
+        <div class="job-salary">£30,000 – £48,000</div>
+      </div>
+      <div class="job-title">Sustainability / Net Zero Officer</div>
+      <div class="job-desc">An emerging and rapidly growing role across construction, local authorities, and large employers. Tracks carbon footprints, oversees green procurement, manages environmental compliance, and reports against UK net zero targets.</div>
+      <div class="job-tags">
+        <span class="job-tag">Construction</span>
+        <span class="job-tag">Local Gov</span>
+        <span class="job-tag">Emerging Role</span>
+      </div>
+      <div class="job-courses-label green">Relevant Bundle Courses</div>
+      <div class="job-courses-list">Net Zero & Sustainability · Environmental Compliance · Noise & Vibration</div>
+    </div>
+
+    <div class="job-card">
+      <div class="job-card-top">
+        <div class="job-icon">🔥</div>
+        <div class="job-salary">£24,000 – £36,000</div>
+      </div>
+      <div class="job-title">Fire Safety Marshal / Warden</div>
+      <div class="job-desc">Required in every UK workplace with 5+ employees. Fire marshals inspect premises, maintain evacuation records, conduct fire drills, and are first responders in an emergency. Employer-funded training with strong demand across all sectors.</div>
+      <div class="job-tags">
+        <span class="job-tag">All Sectors</span>
+        <span class="job-tag">Employer Required</span>
+        <span class="job-tag">Entry Level</span>
+      </div>
+      <div class="job-courses-label">Relevant Bundle Courses</div>
+      <div class="job-courses-list">Fire Safety Awareness · H&S Level 2 · Risk Assessment</div>
+    </div>
+
+    <div class="job-card">
+      <div class="job-card-top">
+        <div class="job-icon">⚠️</div>
+        <div class="job-salary">£26,000 – £40,000</div>
+      </div>
+      <div class="job-title">Asbestos Surveyor / Removal Supervisor</div>
+      <div class="job-desc">With millions of UK buildings still containing asbestos, demand for licensed asbestos surveyors is growing strongly. Asbestos awareness is the legal starting point for entering this specialist, well-paid compliance field.</div>
+      <div class="job-tags">
+        <span class="job-tag">Construction</span>
+        <span class="job-tag">Specialist Role</span>
+        <span class="job-tag">Licensed</span>
+      </div>
+      <div class="job-courses-label">Relevant Bundle Courses</div>
+      <div class="job-courses-list">Asbestos Awareness · COSHH · Working at Height · H&S Level 2</div>
+    </div>
+
+    <div class="job-card">
+      <div class="job-card-top">
+        <div class="job-icon">📋</div>
+        <div class="job-salary">£32,000 – £52,000</div>
+      </div>
+      <div class="job-title">Site Manager / Construction Project Manager</div>
+      <div class="job-desc">Oversees day-to-day operations on UK construction sites — one of the most in-demand roles with 140,000+ vacancies nationally. Complete knowledge of CDM, COSHH, working at height, and environmental compliance is essential for site management roles.</div>
+      <div class="job-tags">
+        <span class="job-tag">Construction</span>
+        <span class="job-tag">Senior Role</span>
+        <span class="job-tag">High Demand</span>
+      </div>
+      <div class="job-courses-label">Relevant Bundle Courses</div>
+      <div class="job-courses-list">CDM · RAMS · COSHH · Working at Height · Asbestos · Net Zero</div>
+    </div>
+
+    <div class="job-card">
+      <div class="job-card-top">
+        <div class="job-icon">🏢</div>
+        <div class="job-salary">£22,000 – £32,000</div>
+      </div>
+      <div class="job-title">Facilities Manager / Building Compliance Officer</div>
+      <div class="job-desc">Manages health, safety, fire, and environmental compliance across commercial or public buildings. Every UK office, school, hospital, and care home needs someone in this role — making it one of the most accessible entry points into compliance careers.</div>
+      <div class="job-tags">
+        <span class="job-tag">All Sectors</span>
+        <span class="job-tag">Office Based</span>
+        <span class="job-tag">Entry to Mid</span>
+      </div>
+      <div class="job-courses-label">Relevant Bundle Courses</div>
+      <div class="job-courses-list">Fire Safety · Manual Handling · H&S Level 2 · Environmental Compliance</div>
+    </div>
+  </div>
+
+  <div class="salary-note">
+    <strong>ℹ️ Salary Disclaimer:</strong> All salary ranges are approximate, sourced from Indeed, Glassdoor, Totaljobs, and CITB salary benchmarking data (2026). Actual salaries vary by employer, region, experience, and qualifications. This bundle supports career development but does not guarantee employment or a specific salary.
+  </div>
+</section>
+
+<!-- PRICING PLANS -->
+<section class="plans-section" id="pricing">
+  <div class="section-tag">Flexible Plans</div>
+  <h2 class="section-title">Pricing for Every<br>Team Size</h2>
+  <p class="section-sub">One learner or a 500-person workforce — we have a plan that works. Team and organisation licences include PDF certificate and transcript options plus lifetime course access for team members.</p>
+  <div class="plans-grid">
+    <div class="plan-card">
+      <div class="plan-name">Individual</div>
+      <div class="plan-price"><sup>£</sup>79</div>
+      <div class="plan-note">Per learner · One-time · 365-day access</div>
+      <ul class="plan-features">
+        <li>All 12 CPD accredited courses</li>
+        <li>18+ hours of content</li>
+        <li>Self-paced learning</li>
+        <li>Any device, anytime</li>
+        <li>365-day access</li>
+      </ul>
+      <a href="#advisor" class="btn-plan btn-plan-outline">Enrol as Individual</a>
+    </div>
+    <div class="plan-card featured">
+      <div class="plan-badge">Most Popular</div>
+      <div class="plan-name">Team</div>
+      <div class="plan-price"><sup>£</sup>349</div>
+      <div class="plan-note">Up to 10 staff · One-time · Lifetime access</div>
+      <ul class="plan-features">
+        <li>Everything in Individual</li>
+        <li>Up to 10 team members</li>
+        <li>Priority email support</li>
+        <li>5 free PDF certificates for any five courses for all team members</li>
+        <li>5 free PDF transcripts for any five courses for all team members</li>
+        <li>Lifetime access to all courses for all team members</li>
+      </ul>
+      <a href="#advisor" class="btn-plan btn-plan-primary">Enrol Your Team</a>
+    </div>
+    <div class="plan-card">
+      <div class="plan-name">Organisation</div>
+      <div class="plan-price"><sup>£</sup>799</div>
+      <div class="plan-note">Unlimited staff · Annual licence</div>
+      <ul class="plan-features">
+        <li>Everything in Team</li>
+        <li>Full LMS admin dashboard</li>
+        <li>Dedicated account manager</li>
+        <li>Free PDF certificates for all courses for 15 team members</li>
+        <li>Free PDF transcripts for all courses for 15 team members</li>
+        <li>Lifetime access to all courses for all team members</li>
+      </ul>
+      <a href="#advisor" class="btn-plan btn-plan-outline">Contact for Licence</a>
+    </div>
+  </div>
+</section>
+
+
+<!-- CUSTOM BUNDLE BUILDER -->
+<section class="section custom-section" id="custom">
+  <div class="custom-intro">
+    <div>
+      <div class="section-tag">Build Your Own</div>
+      <h2 class="section-title">Only Need<br>Certain Courses?<br>Build Your Bundle.</h2>
+      <p class="section-sub">Not every worker needs all 12 courses. Pick exactly what you need and pay only for those — with automatic discounts applied at 3 or more courses.</p>
+      <div class="custom-perks">
+        <div class="custom-perk">
+          <div class="perk-icon">🎯</div>
+          <div class="perk-text">
+            <h4>Pick Any Combination</h4>
+            <p>Mix and match freely across Health & Safety, Construction, or Environmental categories. No minimum order required.</p>
+          </div>
+        </div>
+        <div class="custom-perk">
+          <div class="perk-icon">💰</div>
+          <div class="perk-text">
+            <h4>Automatic Discounts</h4>
+            <p>3–5 courses saves 10%. 6–10 courses saves 20%. All 12 saves 40%. Discount applied instantly as you select.</p>
+          </div>
+        </div>
+        <div class="custom-perk">
+          <div class="perk-icon">🏗️</div>
+          <div class="perk-text">
+            <h4>Perfect for Employers</h4>
+            <p>Only need COSHH and Working at Height for your site team? Or Fire Safety and RAMS for your office? Build exactly what each team needs.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="custom-builder">
+      <div class="builder-header">
+        <h3>Select Your Courses</h3>
+        <div class="builder-counter" id="sc-counter">0 Selected</div>
+      </div>
+
+      <div class="course-picker">
+        <div class="picker-item" role="button" tabindex="0" aria-pressed="false" data-price="12" onclick="scToggle(this)">
+          <div class="picker-checkbox"></div>
+          <div class="picker-cat hs"></div>
+          <div class="picker-name">🦺 Health & Safety in the Workplace (Level 2)</div>
+          <div class="picker-price">£12</div>
+        </div>
+        <div class="picker-item" role="button" tabindex="0" aria-pressed="false" data-price="10" onclick="scToggle(this)">
+          <div class="picker-checkbox"></div>
+          <div class="picker-cat hs"></div>
+          <div class="picker-name">🔃 Manual Handling & Ergonomics for Workers</div>
+          <div class="picker-price">£10</div>
+        </div>
+        <div class="picker-item" role="button" tabindex="0" aria-pressed="false" data-price="10" onclick="scToggle(this)">
+          <div class="picker-checkbox"></div>
+          <div class="picker-cat hs"></div>
+          <div class="picker-name">🔥 Fire Safety Awareness & Evacuation Procedures</div>
+          <div class="picker-price">£10</div>
+        </div>
+        <div class="picker-item" role="button" tabindex="0" aria-pressed="false" data-price="12" onclick="scToggle(this)">
+          <div class="picker-checkbox"></div>
+          <div class="picker-cat hs"></div>
+          <div class="picker-name">📋 Risk Assessment & Method Statements (RAMS)</div>
+          <div class="picker-price">£12</div>
+        </div>
+        <div class="picker-item" role="button" tabindex="0" aria-pressed="false" data-price="14" onclick="scToggle(this)">
+          <div class="picker-checkbox"></div>
+          <div class="picker-cat con"></div>
+          <div class="picker-name">🏗️ Construction Design & Management (CDM)</div>
+          <div class="picker-price">£14</div>
+        </div>
+        <div class="picker-item" role="button" tabindex="0" aria-pressed="false" data-price="12" onclick="scToggle(this)">
+          <div class="picker-checkbox"></div>
+          <div class="picker-cat con"></div>
+          <div class="picker-name">📐 Working at Height Safety</div>
+          <div class="picker-price">£12</div>
+        </div>
+        <div class="picker-item" role="button" tabindex="0" aria-pressed="false" data-price="10" onclick="scToggle(this)">
+          <div class="picker-checkbox"></div>
+          <div class="picker-cat con"></div>
+          <div class="picker-name">⚗️ COSHH — Control of Substances Hazardous to Health</div>
+          <div class="picker-price">£10</div>
+        </div>
+        <div class="picker-item" role="button" tabindex="0" aria-pressed="false" data-price="10" onclick="scToggle(this)">
+          <div class="picker-checkbox"></div>
+          <div class="picker-cat con"></div>
+          <div class="picker-name">⚠️ Asbestos Awareness for Construction Workers</div>
+          <div class="picker-price">£10</div>
+        </div>
+        <div class="picker-item" role="button" tabindex="0" aria-pressed="false" data-price="9" onclick="scToggle(this)">
+          <div class="picker-checkbox"></div>
+          <div class="picker-cat env"></div>
+          <div class="picker-name">🌱 Net Zero & Sustainability Awareness</div>
+          <div class="picker-price">£9</div>
+        </div>
+        <div class="picker-item" role="button" tabindex="0" aria-pressed="false" data-price="9" onclick="scToggle(this)">
+          <div class="picker-checkbox"></div>
+          <div class="picker-cat env"></div>
+          <div class="picker-name">♻️ Environmental Compliance in the Workplace</div>
+          <div class="picker-price">£9</div>
+        </div>
+        <div class="picker-item" role="button" tabindex="0" aria-pressed="false" data-price="12" onclick="scToggle(this)">
+          <div class="picker-checkbox"></div>
+          <div class="picker-cat hs"></div>
+          <div class="picker-name">🩹 First Aid at Work Awareness</div>
+          <div class="picker-price">£12</div>
+        </div>
+        <div class="picker-item" role="button" tabindex="0" aria-pressed="false" data-price="12" onclick="scToggle(this)">
+          <div class="picker-checkbox"></div>
+          <div class="picker-cat con"></div>
+          <div class="picker-name">🔊 Noise & Vibration at Work</div>
+          <div class="picker-price">£12</div>
+        </div>
+      </div>
+
+      <div class="cat-legend">
+        <span><span class="cat-dot" style="background:var(--orange)"></span>Health & Safety</span>
+        <span><span class="cat-dot" style="background:#0077b6"></span>Construction</span>
+        <span><span class="cat-dot" style="background:var(--green)"></span>Environmental</span>
+      </div>
+
+      <div class="builder-summary">
+        <div class="summary-row">
+          <span>Subtotal</span>
+          <span id="sc-subtotal">£0.00</span>
+        </div>
+        <div class="summary-row" id="sc-discountRow" style="display:none;">
+          <span id="sc-discountLabel">Discount</span>
+          <span class="summary-saving" id="sc-discountAmount">-£0.00</span>
+        </div>
+        <div class="summary-row total">
+          <span>Total</span>
+          <span id="sc-total">£0.00</span>
+        </div>
+      </div>
+
+      <button class="builder-cta" id="sc-cta" disabled>Select at least 1 course to continue</button>
+      <div class="builder-note" id="sc-note">💡 Select 3+ courses for 10% off · 6+ for 20% off · All 12 for 40% off</div>
+    </div>
+  </div>
+</section>
+
+<!-- STUDENT ADVISOR -->
+<section class="advisor-section" id="advisor">
+  <div class="advisor-grid">
+    <div class="advisor-left">
+      <div class="section-tag">Free Guidance</div>
+      <h2 class="section-title">Not Sure Which<br>Courses Are Right<br>For You?</h2>
+      <p class="section-sub">Our student advisors are here to help — whether you are a solo worker, a site manager, or an employer training a full team. Get free personalised recommendations with no obligation.</p>
+      <div class="advisor-features">
+        <div class="advisor-feature">Free 1-to-1 course guidance session</div>
+        <div class="advisor-feature">Help choosing the right bundle or custom combination</div>
+        <div class="advisor-feature">Advice on team and organisational licences</div>
+        <div class="advisor-feature">HSE audit readiness checklist included</div>
+        <div class="advisor-feature">Response within 1 working day</div>
+      </div>
+      <div class="advisor-avatars">
+        <div class="avatar-stack">
+          <div class="avatar">👷</div>
+          <div class="avatar">👩</div>
+          <div class="avatar">👨</div>
+        </div>
+        <div class="avatar-text">
+          <strong>Our Student Advisors</strong>
+          Available Mon–Fri, 9am–5pm UK time
+        </div>
+      </div>
+    </div>
+
+    <div class="advisor-form">
+      <div id="sc-formContent">
+        <div class="form-title">Talk to a Student Advisor</div>
+        <div class="form-subtitle">Fill in the form and we will get back to you within 1 working day with personalised recommendations.</div>
+        <div class="form-group">
+          <label>Full Name *</label>
+          <input type="text" id="sc-fullName" placeholder="e.g. James Mitchell">
+        </div>
+        <div class="form-group">
+          <label>Email Address *</label>
+          <input type="email" id="sc-email" placeholder="e.g. james@constructco.co.uk">
+        </div>
+        <div class="form-group">
+          <label>Phone Number *</label>
+          <input type="tel" id="sc-phone" placeholder="e.g. 07700 900000">
+        </div>
+        <div class="form-group">
+          <label>Your Question or Message</label>
+          <textarea id="sc-message" placeholder="e.g. I have a team of 15 construction workers who need CDM and COSHH training — what is the best option?"></textarea>
+        </div>
+        <button class="form-submit" type="button" onclick="scSubmitForm()">Send My Enquiry</button>
+        <div class="form-privacy">Your details are kept private and never shared with third parties. UK GDPR compliant.</div>
+      </div>
+      <div class="form-success" id="sc-formSuccess">
+        <span class="success-icon">✅</span>
+        <h4>Enquiry Received!</h4>
+        <p>Thank you for getting in touch. One of our student advisors will reply to your email within 1 working day with personalised recommendations.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<script>
+  function scToggleMenu(btn) {
+    var links = document.querySelector('.nav-links');
+    var open = links.classList.toggle('open');
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    btn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+  }
+  document.querySelectorAll('.nav-links a').forEach(function(link) {
+    link.addEventListener('click', function() {
+      var links = document.querySelector('.nav-links');
+      var btn = document.querySelector('.menu-toggle');
+      links.classList.remove('open');
+      if (btn) {
+        btn.setAttribute('aria-expanded', 'false');
+        btn.setAttribute('aria-label', 'Open menu');
+      }
+    });
+  });
+  document.querySelectorAll('.picker-item').forEach(function(item) {
+    item.addEventListener('keydown', function(e) {
+      if (e.key === 'Enter' || e.key === ' ') {
+        e.preventDefault();
+        scToggle(item);
+      }
+    });
+  });
+  function scToggle(el) {
+    el.classList.toggle('selected');
+    el.setAttribute('aria-pressed', el.classList.contains('selected') ? 'true' : 'false');
+    scUpdate();
+  }
+  function scUpdate() {
+    const items = document.querySelectorAll('.course-picker .picker-item');
+    let count = 0; let subtotal = 0;
+    items.forEach(function(el) {
+      if (el.classList.contains('selected')) {
+        count++;
+        subtotal += parseFloat(el.dataset.price);
+      }
+    });
+    var pct = 0; var label = '';
+    if (count === 12) { pct = 40; label = '40% bundle discount'; }
+    else if (count >= 6) { pct = 20; label = '20% multi-course discount'; }
+    else if (count >= 3) { pct = 10; label = '10% multi-course discount'; }
+    var disc = subtotal * (pct / 100);
+    var total = subtotal - disc;
+    var counter = document.getElementById('sc-counter');
+    counter.textContent = count === 0 ? '0 Selected' : count + ' Course' + (count > 1 ? 's' : '') + ' Selected';
+    counter.style.background = count > 0 ? 'var(--orange)' : 'var(--charcoal)';
+        document.getElementById('sc-subtotal').textContent = '£' + subtotal.toFixed(2);
+    document.getElementById('sc-total').textContent = count > 0 ? '£' + total.toFixed(2) : '£0.00';
+    var dr = document.getElementById('sc-discountRow');
+    if (pct > 0) {
+      dr.style.display = 'flex';
+      document.getElementById('sc-discountLabel').textContent = label;
+      document.getElementById('sc-discountAmount').textContent = '-£' + disc.toFixed(2);
+    } else { dr.style.display = 'none'; }
+    var cta = document.getElementById('sc-cta');
+    var note = document.getElementById('sc-note');
+    if (count === 0) {
+      cta.disabled = true;
+      cta.textContent = 'Select at least 1 course to continue';
+      note.textContent = 'Select 3+ courses for 10% off - 6+ for 20% off - All 12 for 40% off';
+    } else if (count === 12) {
+      cta.disabled = false;
+      cta.textContent = 'Enrol in Full Bundle - £' + total.toFixed(2) + ' (40% saved!)';
+      note.textContent = 'All 12 courses selected - maximum saving applied!';
+    } else {
+      cta.disabled = false;
+      var s = pct > 0 ? ' (' + pct + '% off)' : '';
+      cta.textContent = 'Enrol in ' + count + ' Course' + (count > 1 ? 's' : '') + ' - £' + total.toFixed(2) + s;
+      if (count < 3) note.textContent = 'Add ' + (3 - count) + ' more course' + (3 - count > 1 ? 's' : '') + ' to unlock 10% discount';
+      else if (count < 6) note.textContent = 'Add ' + (6 - count) + ' more course' + (6 - count > 1 ? 's' : '') + ' to unlock 20% discount';
+      else note.textContent = 'Add ' + (12 - count) + ' more course' + (12 - count > 1 ? 's' : '') + ' for the full bundle at 40% off';
+    }
+  }
+  function scSubmitForm() {
+    var name = document.getElementById('sc-fullName').value.trim();
+    var email = document.getElementById('sc-email').value.trim();
+    var phone = document.getElementById('sc-phone').value.trim();
+    var message = document.getElementById('sc-message').value.trim();
+    var emailOk = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+    if (!name || !email || !phone) {
+      alert('Please fill in your full name, email address, and phone number.');
+      return;
+    }
+    if (!emailOk) {
+      alert('Please enter a valid email address.');
+      return;
+    }
+    var subject = encodeURIComponent('Safe & Compliant Pro course enquiry');
+    var body = encodeURIComponent('Name: ' + name + '\nEmail: ' + email + '\nPhone: ' + phone + '\n\nMessage:\n' + (message || 'No message provided.'));
+    window.location.href = 'mailto:hello@safeandcompliantpro.co.uk?subject=' + subject + '&body=' + body;
+    document.getElementById('sc-formContent').style.display = 'none';
+    document.getElementById('sc-formSuccess').style.display = 'block';
+  }</script>
+
+<!-- FAQ -->
+<section class="section faq-section" id="faq">
+  <div class="section-tag">Common Questions</div>
+  <h2 class="section-title">Frequently Asked<br>Questions</h2>
+  <div class="faq-grid">
+    <div class="faq-item">
+      <h4>Are these courses CPD accredited?</h4>
+      <p>Yes. All 12 courses are designed for CPD learning. Health & safety courses are aligned with HSE guidance, construction courses with CDM 2015 and CITB standards, and environmental courses with the Environment Act 2021.</p>
+    </div>
+    <div class="faq-item">
+      <h4>Does this replace CSCS cards or NVQs?</h4>
+      <p>No — this bundle provides essential awareness and compliance knowledge, not trade qualifications. It complements CSCS cards and NVQs and is an excellent starting point before pursuing hands-on credentials.</p>
+    </div>
+    <div class="faq-item">
+      <h4>Will I get a certificate?</h4>
+      <p>Yes. You receive an instant digital CPD certificate on completion of each course, downloadable as a PDF. Ideal for your employment records, CSCS card applications, or workplace training records.</p>
+    </div>
+    <div class="faq-item">
+      <h4>Is the content aligned with UK workplace requirements?</h4>
+      <p>The content is designed to support employer training and is aligned with key UK legislation including the Health & Safety at Work Act 1974, CDM 2015, COSHH 2002, Control of Asbestos Regulations 2012, and the Environment Act 2021.</p>
+    </div>
+    <div class="faq-item">
+      <h4>How long do I have to complete the courses?</h4>
+      <p>You have 365 days from the date of purchase. All 12 courses are fully self-paced — start and stop whenever suits you. Most learners complete the full bundle within 2–3 weeks.</p>
+    </div>
+    <div class="faq-item">
+      <h4>Can my employer buy this for the whole team?</h4>
+      <p>Absolutely. Our Team licence covers up to 10 staff (£349) and our Organisation licence is unlimited (£799/year). Team and organisation options include PDF certificate/transcript benefits and lifetime access for team members.</p>
+    </div>
+    <div class="faq-item">
+      <h4>Can I buy individual courses instead of the bundle?</h4>
+      <p>Yes — every course is available individually. The bundle saves you 40% versus buying separately, which is why most learners and employers choose it.</p>
+    </div>
+    <div class="faq-item">
+      <h4>Is this suitable for someone new to construction?</h4>
+      <p>Absolutely. The bundle is written for workers at all levels — from complete beginners to experienced site managers refreshing their compliance knowledge. No prior qualifications are required.</p>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-section">
+  <h2>Stay Compliant.<br>Stay Employed.</h2>
+  <p>Join thousands of UK workers and employers who've made their workplaces safer and their careers more secure.</p>
+  <div class="cta-btns">
+    <a href="#advisor" class="btn-cta-white">Get the Full Bundle — £79</a>
+    <a href="#courses" class="btn-cta-outline">Browse All 12 Courses</a>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <p>© 2026 Safe&CompliantPro · CPD Accredited Workplace Compliance Training · UK · <a href="/privacy">Privacy Policy</a> · <a href="/terms">Terms</a> · <a href="mailto:hello@safeandcompliantpro.co.uk">Contact</a></p>
+</footer>
+
+</body>
+</html>
