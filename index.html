@@ -875,6 +875,36 @@ footer a { color: var(--orange); text-decoration: none; }
   .nav-links.open { display:flex; }
   .nav-links a { display:block; padding:10px 0; }
 }
+
+/* -- Refined pillar cards -- */
+.bundle-categories{display:grid;gap:1rem;}
+.cat-block{position:relative;overflow:hidden;border:1px solid var(--border);border-left:6px solid var(--orange);background:linear-gradient(135deg,#fff 0%,#fff8f1 100%);padding:1.2rem 1.4rem 1.25rem;box-shadow:0 14px 34px rgba(24,24,24,.06);}
+.cat-block::after{content:'';position:absolute;right:18px;bottom:-24px;width:120px;height:120px;border-radius:50%;border:22px solid rgba(246,89,0,.08);pointer-events:none;}
+.cat-block:hover{transform:translateY(-2px);box-shadow:0 18px 42px rgba(24,24,24,.1);}
+.cat-block.construction-pillar{border-left-color:#0077b6;background:linear-gradient(135deg,#fff 0%,#eff8ff 100%);}
+.cat-block.construction-pillar::after{border-color:rgba(0,119,182,.1);}
+.cat-block.env-pillar{border-left-color:var(--green);background:linear-gradient(135deg,#fff 0%,#f0fbf5 100%);}
+.cat-block.env-pillar::after{border-color:rgba(44,113,80,.11);}
+.cat-label{position:relative;z-index:1;display:inline-flex;align-items:center;gap:.35rem;margin-bottom:.45rem;}
+.cat-desc{position:relative;z-index:1;max-width:920px;}
+
+/* -- Subtle course-card background imagery -- */
+.course-card{isolation:isolate;overflow:hidden;}
+.course-card::after{content:'';position:absolute;right:-12px;bottom:-18px;width:150px;height:150px;background:var(--course-art) center/contain no-repeat;opacity:.11;pointer-events:none;z-index:0;}
+.course-card>*{position:relative;z-index:1;}
+.course-card:nth-child(1){--course-art:url("data:image/svg+xml,%3Csvg width='180' height='180' viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%23f65900' stroke-width='8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M90 26l48 18v34c0 36-20 61-48 77-28-16-48-41-48-77V44l48-18z'/%3E%3Cpath d='M69 91l15 15 31-39'/%3E%3C/g%3E%3C/svg%3E");}
+.course-card:nth-child(2){--course-art:url("data:image/svg+xml,%3Csvg width='180' height='180' viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%23f65900' stroke-width='8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M54 54h58c18 0 32 14 32 32v12'/%3E%3Cpath d='M128 78l16 20 16-20'/%3E%3Cpath d='M126 126H68c-18 0-32-14-32-32V82'/%3E%3Cpath d='M52 102L36 82 20 102'/%3E%3C/g%3E%3C/svg%3E");}
+.course-card:nth-child(3){--course-art:url("data:image/svg+xml,%3Csvg width='180' height='180' viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%23f65900' stroke-width='8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M90 150c28-18 38-42 26-68-8-17-23-28-27-51-22 18-30 36-25 55-9-4-16-12-20-23-16 22-14 58 9 76 10 8 23 11 37 11z'/%3E%3C/g%3E%3C/svg%3E");}
+.course-card:nth-child(4){--course-art:url("data:image/svg+xml,%3Csvg width='180' height='180' viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%23f65900' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='48' y='30' width='84' height='124' rx='10'/%3E%3Cpath d='M73 30h34l6 16H67l6-16zM68 76h44M68 102h44M68 128h31'/%3E%3C/g%3E%3C/svg%3E");}
+.course-card:nth-child(5){--course-art:url("data:image/svg+xml,%3Csvg width='180' height='180' viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%23f65900' stroke-width='8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M90 38v104M38 90h104'/%3E%3Crect x='32' y='32' width='116' height='116' rx='24'/%3E%3C/g%3E%3C/svg%3E");}
+.course-card:nth-child(6){--course-art:url("data:image/svg+xml,%3Csvg width='180' height='180' viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%230077b6' stroke-width='8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M34 130h112M54 130V68l36-30 36 30v62M70 130V92h40v38M90 38v92'/%3E%3C/g%3E%3C/svg%3E");}
+.course-card:nth-child(7){--course-art:url("data:image/svg+xml,%3Csvg width='180' height='180' viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%230077b6' stroke-width='8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M42 140h96M55 140l35-96 35 96M70 98h40M80 70h20'/%3E%3C/g%3E%3C/svg%3E");}
+.course-card:nth-child(8){--course-art:url("data:image/svg+xml,%3Csvg width='180' height='180' viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%230077b6' stroke-width='8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M72 36h36M80 36v44l-36 54c-7 11 1 24 14 24h64c13 0 21-13 14-24l-36-54V36M61 120h58'/%3E%3C/g%3E%3C/svg%3E");}
+.course-card:nth-child(9){--course-art:url("data:image/svg+xml,%3Csvg width='180' height='180' viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%230077b6' stroke-width='8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M90 30l58 108H32L90 30zM90 70v32M90 126h.1'/%3E%3C/g%3E%3C/svg%3E");}
+.course-card:nth-child(10){--course-art:url("data:image/svg+xml,%3Csvg width='180' height='180' viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%230077b6' stroke-width='8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M54 102c18-18 54-18 72 0M34 78c31-30 81-30 112 0M76 126c8-8 20-8 28 0M90 142h.1M42 48l-18 18M138 48l18 18'/%3E%3C/g%3E%3C/svg%3E");}
+.course-card:nth-child(11){--course-art:url("data:image/svg+xml,%3Csvg width='180' height='180' viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%232c7150' stroke-width='8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M90 142V68M90 82c-28-2-44-16-50-42 28 0 47 13 50 42zM91 104c28-2 44-16 50-42-28 0-47 13-50 42zM50 142h80'/%3E%3C/g%3E%3C/svg%3E");}
+.course-card:nth-child(12){--course-art:url("data:image/svg+xml,%3Csvg width='180' height='180' viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%232c7150' stroke-width='8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M60 62c9-17 28-27 49-21 30 8 43 43 26 69M120 118c-9 17-28 27-49 21-30-8-43-43-26-69M112 38l-3 31 29-10M68 142l3-31-29 10'/%3E%3C/g%3E%3C/svg%3E");}
+@media(max-width:600px){.course-card::after{width:112px;height:112px;opacity:.09;}}
 </style>
 </head>
 <body>
@@ -947,16 +977,16 @@ footer a { color: var(--orange); text-decoration: none; }
       <h2 class="section-title">One Bundle.<br>Three Pillars of<br>UK Compliance.</h2>
       <p class="section-sub">The Safe & Compliant Workplace Bundle is built around practical risk areas UK employers are expected to manage: workplace safety, construction hazards, environmental duties, first aid awareness, and exposure risks such as noise and vibration.</p>
       <div class="bundle-categories">
-        <div class="cat-block">
+        <div class="cat-block hs-pillar">
           <div class="cat-label orange">🦺 Pillar 1 — Health & Safety Core (5 Courses)</div>
           <div class="cat-desc">The practical safety foundation every UK employee needs. Risk assessment, fire safety, manual handling, RAMS, and first aid awareness for workplaces from offices to construction sites.</div>
         </div>
-        <div class="cat-block green">
-          <div class="cat-label green">🏗️ Pillar 2 — Construction Compliance (5 Courses)</div>
+        <div class="cat-block construction-pillar">
+          <div class="cat-label blue">🏗️ Pillar 2 — Construction Compliance (5 Courses)</div>
           <div class="cat-desc">Targeted at the 140,000+ vacancies in UK construction. CDM Regulations, working at height, COSHH, asbestos awareness, and noise/vibration controls — key risk areas for UK construction and industrial workplaces.</div>
         </div>
-        <div class="cat-block">
-          <div class="cat-label blue">🌱 Pillar 3 — Environmental & Sustainability (2 Courses)</div>
+        <div class="cat-block env-pillar">
+          <div class="cat-label green">🌱 Pillar 3 — Environmental & Sustainability (2 Courses)</div>
           <div class="cat-desc">A fast-growing compliance niche for UK workplaces. Net zero awareness and environmental compliance help teams reduce waste, pollution, and sustainability risks.</div>
         </div>
       </div>
@@ -998,227 +1028,186 @@ footer a { color: var(--orange); text-decoration: none; }
   <div class="courses-grid">
 
     <div class="course-card hs">
-      <div class="card-num">01</div>
-      <div class="card-top">
-        <div class="card-icon hs">🦺</div>
-        <div class="card-price">£12</div>
-      </div>
-      <div class="card-title">Health & Safety in the Workplace (Level 2)</div>
-      <div class="card-desc">The essential foundation course for every UK worker. Covers employer and employee duties under the Health & Safety at Work Act 1974, hazard identification, safe working practices, PPE, and accident reporting. Core awareness for workers across many UK roles.</div>
-      <div class="card-meta">
-        <span class="tag hs">1.5 hrs</span>
-        <span class="tag hs">All Staff</span>
-        <span class="tag gold">⭐ Bestseller</span>
-      </div>
-    </div>
+          <div class="card-num">01</div>
+          <div class="card-top">
+            <div class="card-icon hs">🦺</div>
+            <div class="card-price">£12</div>
+          </div>
+          <div class="card-title">Health & Safety in the Workplace (Level 2)</div>
+          <div class="card-desc">The essential foundation course for every UK worker. Covers employer and employee duties under the Health & Safety at Work Act 1974, hazard identification, safe working practices, PPE, and accident reporting. Core awareness for workers across many UK roles.</div>
+          <div class="card-meta">
+            <span class="tag hs">1.5 hrs</span>
+            <span class="tag hs">All Staff</span>
+            <span class="tag gold">⭐ Bestseller</span>
+          </div>
+        </div>
 
-    <div class="course-card hs">
-      <div class="card-num">02</div>
-      <div class="card-top">
-        <div class="card-icon hs">🔃</div>
-        <div class="card-price">£10</div>
-      </div>
-      <div class="card-title">Manual Handling & Ergonomics for Workers</div>
-      <div class="card-desc">Manual handling injuries account for over a third of UK workplace injuries. This course covers the Manual Handling Operations Regulations 1992, safe lifting techniques, ergonomic risk assessment, and how to reduce musculoskeletal disorders in any workplace setting.</div>
-      <div class="card-meta">
-        <span class="tag hs">1 hr</span>
-        <span class="tag hs">All Sectors</span>
-        <span class="tag gold">⭐ High Demand</span>
-      </div>
-    </div>
+        <div class="course-card hs">
+          <div class="card-num">02</div>
+          <div class="card-top">
+            <div class="card-icon hs">🔃</div>
+            <div class="card-price">£10</div>
+          </div>
+          <div class="card-title">Manual Handling & Ergonomics for Workers</div>
+          <div class="card-desc">Manual handling injuries account for over a third of UK workplace injuries. This course covers the Manual Handling Operations Regulations 1992, safe lifting techniques, ergonomic risk assessment, and how to reduce musculoskeletal disorders in any workplace setting.</div>
+          <div class="card-meta">
+            <span class="tag hs">1 hr</span>
+            <span class="tag hs">All Sectors</span>
+            <span class="tag gold">⭐ High Demand</span>
+          </div>
+        </div>
 
-    <div class="course-card hs">
-      <div class="card-num">03</div>
-      <div class="card-top">
-        <div class="card-icon hs">🔥</div>
-        <div class="card-price">£10</div>
-      </div>
-      <div class="card-title">Fire Safety Awareness & Evacuation Procedures</div>
-      <div class="card-desc">Covers the Regulatory Reform (Fire Safety) Order 2005, fire triangle and classes of fire, fire risk assessment basics, alarm and evacuation procedures, fire extinguisher types, and the role of fire marshals. Essential awareness for workplace fire safety arrangements.</div>
-      <div class="card-meta">
-        <span class="tag hs">1 hr</span>
-        <span class="tag hs">All Staff</span>
-        <span class="tag hs">Legal Requirement</span>
-      </div>
-    </div>
+        <div class="course-card hs">
+          <div class="card-num">03</div>
+          <div class="card-top">
+            <div class="card-icon hs">🔥</div>
+            <div class="card-price">£10</div>
+          </div>
+          <div class="card-title">Fire Safety Awareness & Evacuation Procedures</div>
+          <div class="card-desc">Covers the Regulatory Reform (Fire Safety) Order 2005, fire triangle and classes of fire, fire risk assessment basics, alarm and evacuation procedures, fire extinguisher types, and the role of fire marshals. Essential awareness for workplace fire safety arrangements.</div>
+          <div class="card-meta">
+            <span class="tag hs">1 hr</span>
+            <span class="tag hs">All Staff</span>
+            <span class="tag hs">Legal Requirement</span>
+          </div>
+        </div>
 
-    <div class="course-card hs">
-      <div class="card-num">04</div>
-      <div class="card-top">
-        <div class="card-icon hs">📋</div>
-        <div class="card-price">£12</div>
-      </div>
-      <div class="card-title">Risk Assessment & Method Statements (RAMS)</div>
-      <div class="card-desc">Teaches workers and supervisors how to write and interpret RAMS documents — aligned with the Management of Health & Safety at Work Regulations 1999. Covers five-step risk assessment, hierarchy of controls, and dynamic risk assessment in live environments.</div>
-      <div class="card-meta">
-        <span class="tag hs">1.5 hrs</span>
-        <span class="tag hs">Supervisors</span>
-        <span class="tag hs">Managers</span>
-      </div>
-    </div>
+        <div class="course-card hs">
+          <div class="card-num">04</div>
+          <div class="card-top">
+            <div class="card-icon hs">📋</div>
+            <div class="card-price">£12</div>
+          </div>
+          <div class="card-title">Risk Assessment & Method Statements (RAMS)</div>
+          <div class="card-desc">Teaches workers and supervisors how to write and interpret RAMS documents — aligned with the Management of Health & Safety at Work Regulations 1999. Covers five-step risk assessment, hierarchy of controls, and dynamic risk assessment in live environments.</div>
+          <div class="card-meta">
+            <span class="tag hs">1.5 hrs</span>
+            <span class="tag hs">Supervisors</span>
+            <span class="tag hs">Managers</span>
+          </div>
+        </div>
 
-    <div class="course-card construction">
-      <div class="card-num">05</div>
-      <div class="card-top">
-        <div class="card-icon construction">🏗️</div>
-        <div class="card-price">£14</div>
-      </div>
-      <div class="card-title">Construction Design & Management (CDM) Regulations</div>
-      <div class="card-desc">CDM 2015 is the primary UK regulation governing health, safety, and welfare in construction projects. This course covers duty holder roles (client, principal designer, principal contractor), notification requirements, construction phase plans, and health & safety files.</div>
-      <div class="card-meta">
-        <span class="tag construction">2 hrs</span>
-        <span class="tag construction">Construction</span>
-        <span class="tag gold">⭐ Bestseller</span>
-      </div>
-    </div>
+        <div class="course-card hs">
+          <div class="card-num">05</div>
+          <div class="card-top">
+            <div class="card-icon hs">🩹</div>
+            <div class="card-price">£12</div>
+          </div>
+          <div class="card-title">First Aid at Work Awareness</div>
+          <div class="card-desc">Introduces workplace first aid responsibilities, first aid arrangements, common incidents, casualty awareness, escalation to emergency services, and the role of first aid equipment. Awareness-level training for employees and supervisors, not a practical first-aider qualification.</div>
+          <div class="card-meta">
+            <span class="tag hs">2.5 hrs</span>
+            <span class="tag hs">All Staff</span>
+            <span class="tag gold">🆕 New</span>
+          </div>
+        </div>
 
-    <div class="course-card construction">
-      <div class="card-num">06</div>
-      <div class="card-top">
-        <div class="card-icon construction">📐</div>
-        <div class="card-price">£12</div>
-      </div>
-      <div class="card-title">Working at Height Safety</div>
-      <div class="card-desc">Falls from height remain the single biggest cause of workplace fatalities in the UK. This course covers the Work at Height Regulations 2005, hierarchy of controls for working at height, scaffold, ladder, and MEWP safety, and rescue planning. HSE-aligned content throughout.</div>
-      <div class="card-meta">
-        <span class="tag construction">1.5 hrs</span>
-        <span class="tag construction">Construction</span>
-        <span class="tag construction">Facilities</span>
-      </div>
-    </div>
+        <div class="course-card construction">
+          <div class="card-num">06</div>
+          <div class="card-top">
+            <div class="card-icon construction">🏗️</div>
+            <div class="card-price">£14</div>
+          </div>
+          <div class="card-title">Construction Design & Management (CDM) Regulations</div>
+          <div class="card-desc">CDM 2015 is the primary UK regulation governing health, safety, and welfare in construction projects. This course covers duty holder roles (client, principal designer, principal contractor), notification requirements, construction phase plans, and health & safety files.</div>
+          <div class="card-meta">
+            <span class="tag construction">2 hrs</span>
+            <span class="tag construction">Construction</span>
+            <span class="tag gold">⭐ Bestseller</span>
+          </div>
+        </div>
 
-    <div class="course-card construction">
-      <div class="card-num">07</div>
-      <div class="card-top">
-        <div class="card-icon construction">⚗️</div>
-        <div class="card-price">£10</div>
-      </div>
-      <div class="card-title">COSHH — Control of Substances Hazardous to Health</div>
-      <div class="card-desc">The COSHH Regulations 2002 require employers to assess and control exposure to hazardous substances. This course covers COSHH assessment, substance classifications, safe storage and handling, personal protective equipment, health surveillance, and emergency procedures.</div>
-      <div class="card-meta">
-        <span class="tag construction">1 hr</span>
-        <span class="tag construction">Construction</span>
-        <span class="tag hs">Manufacturing</span>
-      </div>
-    </div>
+        <div class="course-card construction">
+          <div class="card-num">07</div>
+          <div class="card-top">
+            <div class="card-icon construction">📐</div>
+            <div class="card-price">£12</div>
+          </div>
+          <div class="card-title">Working at Height Safety</div>
+          <div class="card-desc">Falls from height remain the single biggest cause of workplace fatalities in the UK. This course covers the Work at Height Regulations 2005, hierarchy of controls for working at height, scaffold, ladder, and MEWP safety, and rescue planning. HSE-aligned content throughout.</div>
+          <div class="card-meta">
+            <span class="tag construction">1.5 hrs</span>
+            <span class="tag construction">Construction</span>
+            <span class="tag construction">Facilities</span>
+          </div>
+        </div>
 
-    <div class="course-card construction">
-      <div class="card-num">08</div>
-      <div class="card-top">
-        <div class="card-icon construction">⚠️</div>
-        <div class="card-price">£10</div>
-      </div>
-      <div class="card-title">Asbestos Awareness for Construction Workers</div>
-      <div class="card-desc">Asbestos causes around 5,000 deaths per year in the UK — more than any other single work-related cause. This course covers the Control of Asbestos Regulations 2012, types of asbestos-containing materials (ACMs), how to identify risk, what to do if asbestos is disturbed, and legal duties.</div>
-      <div class="card-meta">
-        <span class="tag construction">1 hr</span>
-        <span class="tag construction">Legal Requirement</span>
-        <span class="tag gold">⭐ High Demand</span>
-      </div>
-    </div>
+        <div class="course-card construction">
+          <div class="card-num">08</div>
+          <div class="card-top">
+            <div class="card-icon construction">⚗️</div>
+            <div class="card-price">£10</div>
+          </div>
+          <div class="card-title">COSHH — Control of Substances Hazardous to Health</div>
+          <div class="card-desc">The COSHH Regulations 2002 require employers to assess and control exposure to hazardous substances. This course covers COSHH assessment, substance classifications, safe storage and handling, personal protective equipment, health surveillance, and emergency procedures.</div>
+          <div class="card-meta">
+            <span class="tag construction">1 hr</span>
+            <span class="tag construction">Construction</span>
+            <span class="tag hs">Manufacturing</span>
+          </div>
+        </div>
 
-    <div class="course-card env">
-      <div class="card-num">09</div>
-      <div class="card-top">
-        <div class="card-icon env">🌱</div>
-        <div class="card-price">£9</div>
-      </div>
-      <div class="card-title">Net Zero & Sustainability Awareness for Construction</div>
-      <div class="card-desc">The UK's legally binding net zero target by 2050 is already reshaping construction procurement and tendering. This course covers the UK net zero strategy, embodied carbon, sustainable materials, green building standards, and what sustainability means for construction workers on site today.</div>
-      <div class="card-meta">
-        <span class="tag env">1.5 hrs</span>
-        <span class="tag env">All Construction</span>
-        <span class="tag gold">🆕 Fast Growing</span>
-      </div>
-    </div>
+        <div class="course-card construction">
+          <div class="card-num">09</div>
+          <div class="card-top">
+            <div class="card-icon construction">⚠️</div>
+            <div class="card-price">£10</div>
+          </div>
+          <div class="card-title">Asbestos Awareness for Construction Workers</div>
+          <div class="card-desc">Asbestos causes around 5,000 deaths per year in the UK — more than any other single work-related cause. This course covers the Control of Asbestos Regulations 2012, types of asbestos-containing materials (ACMs), how to identify risk, what to do if asbestos is disturbed, and legal duties.</div>
+          <div class="card-meta">
+            <span class="tag construction">1 hr</span>
+            <span class="tag construction">Legal Requirement</span>
+            <span class="tag gold">⭐ High Demand</span>
+          </div>
+        </div>
 
-    <div class="course-card env">
-      <div class="card-num">10</div>
-      <div class="card-top">
-        <div class="card-icon env">♻️</div>
-        <div class="card-price">£9</div>
-      </div>
-      <div class="card-title">Environmental Compliance in the Workplace</div>
-      <div class="card-desc">Covers UK environmental legislation including the Environment Act 2021, waste management duties, pollution prevention, noise and dust control, and environmental incident reporting. Relevant for any UK workplace — from construction sites to offices and care settings.</div>
-      <div class="card-meta">
-        <span class="tag env">1 hr</span>
-        <span class="tag env">All Sectors</span>
-        <span class="tag env">Legal Requirement</span>
-      </div>
-    </div>
+        <div class="course-card construction">
+          <div class="card-num">10</div>
+          <div class="card-top">
+            <div class="card-icon construction">🔊</div>
+            <div class="card-price">£12</div>
+          </div>
+          <div class="card-title">Noise & Vibration at Work</div>
+          <div class="card-desc">Covers how workplace noise and vibration are generated, how exposure can affect workers and equipment, basic measurement concepts, control methods, hearing protection, vibration isolation, damping, and practical steps for reducing risk in industrial and construction environments.</div>
+          <div class="card-meta">
+            <span class="tag construction">1.5 hrs</span>
+            <span class="tag construction">Construction</span>
+            <span class="tag hs">Industrial</span>
+          </div>
+        </div>
 
-    <div class="course-card hs">
-      <div class="card-num">11</div>
-      <div class="card-top">
-        <div class="card-icon hs">🩹</div>
-        <div class="card-price">£12</div>
-      </div>
-      <div class="card-title">First Aid at Work Awareness</div>
-      <div class="card-desc">Introduces workplace first aid responsibilities, first aid arrangements, common incidents, casualty awareness, escalation to emergency services, and the role of first aid equipment. Awareness-level training for employees and supervisors, not a practical first-aider qualification.</div>
-      <div class="card-meta">
-        <span class="tag hs">2.5 hrs</span>
-        <span class="tag hs">All Staff</span>
-        <span class="tag gold">🆕 New</span>
-      </div>
-    </div>
+        <div class="course-card env">
+          <div class="card-num">11</div>
+          <div class="card-top">
+            <div class="card-icon env">🌱</div>
+            <div class="card-price">£9</div>
+          </div>
+          <div class="card-title">Net Zero & Sustainability Awareness for Construction</div>
+          <div class="card-desc">The UK's legally binding net zero target by 2050 is already reshaping construction procurement and tendering. This course covers the UK net zero strategy, embodied carbon, sustainable materials, green building standards, and what sustainability means for construction workers on site today.</div>
+          <div class="card-meta">
+            <span class="tag env">1.5 hrs</span>
+            <span class="tag env">All Construction</span>
+            <span class="tag gold">🆕 Fast Growing</span>
+          </div>
+        </div>
 
-    <div class="course-card construction">
-      <div class="card-num">12</div>
-      <div class="card-top">
-        <div class="card-icon construction">🔊</div>
-        <div class="card-price">£12</div>
-      </div>
-      <div class="card-title">Noise & Vibration at Work</div>
-      <div class="card-desc">Covers how workplace noise and vibration are generated, how exposure can affect workers and equipment, basic measurement concepts, control methods, hearing protection, vibration isolation, damping, and practical steps for reducing risk in industrial and construction environments.</div>
-      <div class="card-meta">
-        <span class="tag construction">1.5 hrs</span>
-        <span class="tag construction">Construction</span>
-        <span class="tag hs">Industrial</span>
-      </div>
-    </div>
+        <div class="course-card env">
+          <div class="card-num">12</div>
+          <div class="card-top">
+            <div class="card-icon env">♻️</div>
+            <div class="card-price">£9</div>
+          </div>
+          <div class="card-title">Environmental Compliance in the Workplace</div>
+          <div class="card-desc">Covers UK environmental legislation including the Environment Act 2021, waste management duties, pollution prevention, noise and dust control, and environmental incident reporting. Relevant for any UK workplace — from construction sites to offices and care settings.</div>
+          <div class="card-meta">
+            <span class="tag env">1 hr</span>
+            <span class="tag env">All Sectors</span>
+            <span class="tag env">Legal Requirement</span>
+          </div>
+        </div>
 
-  </div>
-</section>
 
-<!-- PRICING TABLE -->
-<section class="section table-section" id="compare">
-  <div class="section-tag">Transparent Pricing</div>
-  <h2 class="section-title">Individual vs Bundle</h2>
-  <p class="section-sub">Buy any course on its own or save 40% with the full bundle — the smarter choice for teams and employers.</p>
-  <div style="margin-top:2.5rem; overflow-x:auto;">
-    <table class="price-table">
-      <thead>
-        <tr>
-          <th style="width:8px;"></th>
-          <th>#</th>
-          <th>Course</th>
-          <th>Category</th>
-          <th>Duration</th>
-          <th>Price</th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr><td class="td-cat hs"></td><td>01</td><td class="td-name">Health & Safety in the Workplace (Level 2)</td><td><span class="tag hs">H&S</span></td><td>1.5 hrs</td><td class="td-price">£12</td></tr>
-        <tr><td class="td-cat hs"></td><td>02</td><td class="td-name">Manual Handling & Ergonomics</td><td><span class="tag hs">H&S</span></td><td>1 hr</td><td class="td-price">£10</td></tr>
-        <tr><td class="td-cat hs"></td><td>03</td><td class="td-name">Fire Safety Awareness & Evacuation</td><td><span class="tag hs">H&S</span></td><td>1 hr</td><td class="td-price">£10</td></tr>
-        <tr><td class="td-cat hs"></td><td>04</td><td class="td-name">Risk Assessment & Method Statements (RAMS)</td><td><span class="tag hs">H&S</span></td><td>1.5 hrs</td><td class="td-price">£12</td></tr>
-        <tr><td class="td-cat con"></td><td>05</td><td class="td-name">CDM Regulations</td><td><span class="tag construction">Construction</span></td><td>2 hrs</td><td class="td-price">£14</td></tr>
-        <tr><td class="td-cat con"></td><td>06</td><td class="td-name">Working at Height Safety</td><td><span class="tag construction">Construction</span></td><td>1.5 hrs</td><td class="td-price">£12</td></tr>
-        <tr><td class="td-cat con"></td><td>07</td><td class="td-name">COSHH</td><td><span class="tag construction">Construction</span></td><td>1 hr</td><td class="td-price">£10</td></tr>
-        <tr><td class="td-cat con"></td><td>08</td><td class="td-name">Asbestos Awareness</td><td><span class="tag construction">Construction</span></td><td>1 hr</td><td class="td-price">£10</td></tr>
-        <tr><td class="td-cat env"></td><td>09</td><td class="td-name">Net Zero & Sustainability Awareness</td><td><span class="tag env">Environmental</span></td><td>1.5 hrs</td><td class="td-price">£9</td></tr>
-        <tr><td class="td-cat env"></td><td>10</td><td class="td-name">Environmental Compliance in the Workplace</td><td><span class="tag env">Environmental</span></td><td>1 hr</td><td class="td-price">£9</td></tr>
-        <tr><td class="td-cat hs"></td><td>11</td><td class="td-name">First Aid at Work Awareness</td><td><span class="tag hs">H&S</span></td><td>2.5 hrs</td><td class="td-price">£12</td></tr>
-        <tr><td class="td-cat con"></td><td>12</td><td class="td-name">Noise & Vibration at Work</td><td><span class="tag construction">Construction</span></td><td>1.5 hrs</td><td class="td-price">£12</td></tr>
-      </tbody>
-      <tfoot>
-        <tr>
-          <td colspan="4">Safe & Compliant Workplace Bundle — All 12 Courses</td>
-          <td>18+ hrs</td>
-          <td><span style="text-decoration:line-through;opacity:0.4;margin-right:0.4rem">£132</span> £79 <span class="save-chip">Save £53</span></td>
-        </tr>
-      </tfoot>
-    </table>
   </div>
 </section>
 
